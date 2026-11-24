@@ -3,11 +3,13 @@ import { defineMessages } from '@edx/frontend-platform/i18n';
 const messages = defineMessages({
   creditTitle: {
     id: 'course-authoring.schedule.credit.title',
-    defaultMessage: 'Course credit requirements',
+    defaultMessage: 'Workshop credit requirements',
+    description: '[BW Custom]',
   },
   creditDescription: {
     id: 'course-authoring.schedule.credit.description',
-    defaultMessage: 'Steps required to earn course credit',
+    defaultMessage: 'Steps required to earn workshop credit',
+    description: '[BW Custom]',
   },
   creditHelp: {
     id: 'course-authoring.schedule.credit.help',

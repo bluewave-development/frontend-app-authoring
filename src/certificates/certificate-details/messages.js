@@ -8,28 +8,28 @@ const messages = defineMessages({
   },
   detailsCourseTitle: {
     id: 'course-authoring.certificates.details.course.title',
-    defaultMessage: 'Course title',
-    description: 'Label for displaying the official course title in the certificate details section',
+    defaultMessage: 'Workshop title',
+    description: '[BW Custom]Label for displaying the official course title in the certificate details section',
   },
   detailsCourseTitleOverride: {
     id: 'course-authoring.certificates.details.course.title.override',
-    defaultMessage: 'Course title override',
-    description: 'Label for the course title override input field',
+    defaultMessage: 'Workshop title override',
+    description: '[BW Custom]Label for the course title override input field',
   },
   detailsCourseTitleOverrideDescription: {
     id: 'course-authoring.certificates.details.course.title.override.description',
-    defaultMessage: 'Specify an alternative to the official course title to display on certificates. Leave blank to use the official course title.',
-    description: 'Helper text under the course title override input field',
+    defaultMessage: 'Specify an alternative to the official workshop title to display on certificates. Leave blank to use the official workshop title.',
+    description: '[BW Custom]Helper text under the course title override input field',
   },
   detailsCourseNumber: {
     id: 'course-authoring.certificates.details.course.number',
-    defaultMessage: 'Course number',
-    description: 'Label for displaying the official course number in the certificate details section',
+    defaultMessage: 'Workshop number',
+    description: '[BW Custom]Label for displaying the official course number in the certificate details section',
   },
   detailsCourseNumberOverride: {
     id: 'course-authoring.certificates.details.course.number.override',
-    defaultMessage: 'Course number override',
-    description: 'Label for the course number override input field',
+    defaultMessage: 'Workshop number override',
+    description: '[BW Custom]Label for the course number override input field',
   },
   deleteCertificateConfirmationTitle: {
     id: 'course-authoring.certificates.details.confirm-modal',

@@ -47,7 +47,8 @@ const messages = defineMessages({
   },
   totalNumberDescription: {
     id: 'course-authoring.grading-settings.assignment.total-number.description',
-    defaultMessage: 'The number of subsections in the course that contain problems of this assignment type.',
+    defaultMessage: 'The number of subsections in the workshop that contain problems of this assignment type.',
+    description: '[BW Custom]',
   },
   totalNumberErrorMessage: {
     id: 'course-authoring.grading-settings.assignment.total-number.error.message',
@@ -71,19 +72,23 @@ const messages = defineMessages({
   },
   assignmentAlertWarningTitle: {
     id: 'course-authoring.grading-settings.assignment.alert.warning.title',
-    defaultMessage: 'Warning: The number of {type} assignments defined here does not match the current number of {type} assignments in the course:',
+    defaultMessage: 'Warning: The number of {type} assignments defined here does not match the current number of {type} assignments in the workshop:',
+    description: '[BW Custom]',
   },
   assignmentAlertWarningDescription: {
     id: 'course-authoring.grading-settings.assignment.alert.warning.description',
-    defaultMessage: 'There are no assignments of this type in the course.',
+    defaultMessage: 'There are no assignments of this type in the workshop.',
+    description: '[BW Custom]',
   },
   assignmentAlertWarningUsageTitle: {
     id: 'course-authoring.grading-settings.assignment.alert.warning.usage.title',
-    defaultMessage: 'Warning: The number of {type} assignments defined here does not match the current number of {type} assignments in the course:',
+    defaultMessage: 'Warning: The number of {type} assignments defined here does not match the current number of {type} assignments in the workshop:',
+    description: '[BW Custom]',
   },
   assignmentAlertWarningSuccess: {
     id: 'course-authoring.grading-settings.assignment.alert.success.title',
-    defaultMessage: 'The number of {type} assignments in the course matches the number defined here.',
+    defaultMessage: 'The number of {type} assignments in the workshop matches the number defined here.',
+    description: '[BW Custom]',
   },
   assignmentDeleteButton: {
     id: 'course-authoring.grading-settings.assignment.delete.button',

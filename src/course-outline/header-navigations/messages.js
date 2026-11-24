@@ -15,7 +15,8 @@ const messages = defineMessages({
   },
   reindexButtonTooltip: {
     id: 'course-authoring.course-outline.header-navigations.button.reindex.tooltip',
-    defaultMessage: 'Reindex current course',
+    defaultMessage: 'Reindex current workshop',
+    description: '[BW Custom]',
   },
   expandAllButton: {
     id: 'course-authoring.course-outline.header-navigations.button.expand-all',

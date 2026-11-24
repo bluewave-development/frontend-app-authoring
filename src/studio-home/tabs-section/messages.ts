@@ -3,11 +3,13 @@ import { defineMessages } from '@edx/frontend-platform/i18n';
 const messages = defineMessages({
   coursesTabTitle: {
     id: 'course-authoring.studio-home.courses.tab.title',
-    defaultMessage: 'Courses',
+    defaultMessage: 'Workshops',
+    description: '[BW Custom]',
   },
   courseTabErrorMessage: {
     id: 'course-authoring.studio-home.courses.tab.error.message',
-    defaultMessage: 'Failed to fetch courses. Please try again later.',
+    defaultMessage: 'Failed to fetch workshops. Please try again later.',
+    description: '[BW Custom]',
   },
   coursesPaginationInfo: {
     id: 'course-authoring.studio-home.courses.pagination.info',
@@ -27,11 +29,13 @@ const messages = defineMessages({
   },
   archivedTabTitle: {
     id: 'course-authoring.studio-home.archived.tab.title',
-    defaultMessage: 'Archived courses',
+    defaultMessage: 'Archived workshops',
+    description: '[BW Custom]',
   },
   archiveTabErrorMessage: {
     id: 'course-authoring.studio-home.archived.tab.error.message',
-    defaultMessage: 'Failed to fetch archived courses. Please try again later.',
+    defaultMessage: 'Failed to fetch archived workshops. Please try again later.',
+    description: '[BW Custom]',
   },
   coursesTabCourseNotFoundAlertTitle: {
     id: 'course-authoring.studio-home.courses.tab.course.not.found.alert.title',
@@ -39,7 +43,8 @@ const messages = defineMessages({
   },
   coursesTabCourseNotFoundAlertMessage: {
     id: 'course-authoring.studio-home.courses.tab.course.not.found.alert.message',
-    defaultMessage: 'There are no courses with the current filters.',
+    defaultMessage: 'There are no workshops with the current filters.',
+    description: '[BW Custom]',
   },
   coursesTabCourseNotFoundAlertCleanFiltersButton: {
     id: 'course-authoring.studio-home.courses.tab.course.not.found.alert.clean.filters.button',

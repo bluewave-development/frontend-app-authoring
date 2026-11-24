@@ -48,8 +48,9 @@ const messages = defineMessages({
   },
   confirmUnassignText: {
     id: 'course-authoring.taxonomy-manage-orgs.confirm-dialog.text',
-    defaultMessage: 'Content authors from unassigned organizations will not be able to tag course content with '
+    defaultMessage: 'Content authors from unassigned organizations will not be able to tag workshop content with '
     + '{taxonomyName}. Are you sure you want to continue?',
+    description: '[BW Custom]',
   },
   continueButton: {
     id: 'course-authoring.taxonomy-manage-orgs.confirm-dialog.button.continue',

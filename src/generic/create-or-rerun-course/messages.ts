@@ -4,7 +4,8 @@ import { MAX_TOTAL_LENGTH } from '../../data/constants';
 const messages = defineMessages({
   courseDisplayNameLabel: {
     id: 'course-authoring.create-or-rerun-course.display-name.label',
-    defaultMessage: 'Course name',
+    defaultMessage: 'Workshop name',
+    description: '[BW Custom]',
   },
   courseDisplayNamePlaceholder: {
     id: 'course-authoring.create-or-rerun-course.display-name.placeholder',
@@ -12,11 +13,13 @@ const messages = defineMessages({
   },
   courseDisplayNameCreateHelpText: {
     id: 'course-authoring.create-or-rerun-course.create.display-name.help-text',
-    defaultMessage: 'The public display name for your course. This cannot be changed, but you can set a different display name in advanced settings later.',
+    defaultMessage: 'The public display name for your workshop. This cannot be changed, but you can set a different display name in advanced settings later.',
+    description: '[BW Custom]',
   },
   courseDisplayNameRerunHelpText: {
     id: 'course-authoring.create-or-rerun-course.rerun.display-name.help-text',
-    defaultMessage: 'The public display name for the new course. (This name is often the same as the original course name.)',
+    defaultMessage: 'The public display name for the new workshop. (This name is often the same as the original workshop name.)',
+    description: '[BW Custom]',
   },
   courseOrgLabel: {
     id: 'course-authoring.create-or-rerun-course.org.label',
@@ -32,11 +35,13 @@ const messages = defineMessages({
   },
   courseOrgCreateHelpText: {
     id: 'course-authoring.create-or-rerun-course.create.org.help-text',
-    defaultMessage: 'The name of the organization sponsoring the course. {strong} This cannot be changed, but you can set a different display name in advanced settings later.',
+    defaultMessage: 'The name of the organization sponsoring the workshop. {strong} This cannot be changed, but you can set a different display name in advanced settings later.',
+    description: '[BW Custom]',
   },
   courseOrgRerunHelpText: {
     id: 'course-authoring.create-or-rerun-course.rerun.org.help-text',
-    defaultMessage: 'The name of the organization sponsoring the new course. (This name is often the same as the original organization name.) {strong}',
+    defaultMessage: 'The name of the organization sponsoring the new workshop. (This name is often the same as the original organization name.) {strong}',
+    description: '[BW Custom]',
   },
   courseNoteNoSpaceAllowedStrong: {
     id: 'course-authoring.create-or-rerun-course.no-space-allowed.strong',
@@ -44,11 +49,13 @@ const messages = defineMessages({
   },
   courseNoteOrgNameIsPartStrong: {
     id: 'course-authoring.create-or-rerun-course.org.help-text.strong',
-    defaultMessage: 'Note: The organization name is part of the course URL.',
+    defaultMessage: 'Note: The organization name is part of the workshop URL.',
+    description: '[BW Custom]',
   },
   courseNumberLabel: {
     id: 'course-authoring.create-or-rerun-course.number.label',
-    defaultMessage: 'Course number',
+    defaultMessage: 'Workshop number',
+    description: '[BW Custom]',
   },
   courseNumberPlaceholder: {
     id: 'course-authoring.create-or-rerun-course.number.placeholder',
@@ -56,19 +63,23 @@ const messages = defineMessages({
   },
   courseNumberCreateHelpText: {
     id: 'course-authoring.create-or-rerun-course.create.number.help-text',
-    defaultMessage: 'The unique number that identifies your course within your organization. {strong}',
+    defaultMessage: 'The unique number that identifies your workshop within your organization. {strong}',
+    description: '[BW Custom]',
   },
   courseNumberRerunHelpText: {
     id: 'course-authoring.create-or-rerun-course.rerun.number.help-text',
-    defaultMessage: 'The unique number that identifies the new course within the organization. (This number will be the same as the original course number and cannot be changed.)',
+    defaultMessage: 'The unique number that identifies the new workshop within the organization. (This number will be the same as the original workshop number and cannot be changed.)',
+    description: '[BW Custom]',
   },
   courseNotePartCourseURLRequireStrong: {
     id: 'course-authoring.create-or-rerun-course.number.help-text.strong',
-    defaultMessage: 'Note: This is part of your course URL, so no spaces or special characters are allowed and it cannot be changed.',
+    defaultMessage: 'Note: This is part of your workshop URL, so no spaces or special characters are allowed and it cannot be changed.',
+    description: '[BW Custom]',
   },
   courseRunLabel: {
     id: 'course-authoring.create-or-rerun-course.run.label',
-    defaultMessage: 'Course run',
+    defaultMessage: 'Workshop run',
+    description: '[BW Custom]',
   },
   courseRunPlaceholder: {
     id: 'course-authoring.create-or-rerun-course.run.placeholder',
@@ -76,11 +87,13 @@ const messages = defineMessages({
   },
   courseRunCreateHelpText: {
     id: 'course-authoring.create-or-rerun-course.create.run.help-text',
-    defaultMessage: 'The term in which your course will run. {strong}',
+    defaultMessage: 'The term in which your workshop will run. {strong}',
+    description: '[BW Custom]',
   },
   courseRunRerunHelpText: {
     id: 'course-authoring.create-or-rerun-course.create.rerun.help-text',
-    defaultMessage: 'The term in which the new course will run. (This value is often different than the original course run value.){strong}',
+    defaultMessage: 'The term in which the new workshop will run. (This value is often different than the original workshop run value.){strong}',
+    description: '[BW Custom]',
   },
   defaultPlaceholder: {
     id: 'course-authoring.create-or-rerun-course.default-placeholder',
@@ -120,7 +133,8 @@ const messages = defineMessages({
   },
   totalLengthError: {
     id: 'course-authoring.create-or-rerun-course.total-length-error.error',
-    defaultMessage: `The combined length of the organization, course number and course run fields cannot be more than ${MAX_TOTAL_LENGTH} characters.`,
+    defaultMessage: `The combined length of the organization, workshop number and workshop run fields cannot be more than ${MAX_TOTAL_LENGTH} characters.`,
+    description: `[BW Custom]`,
   },
   alertErrorExistsAriaLabelledBy: {
     id: 'course-authoring.create-or-rerun-course.error.already-exists.labelledBy',

@@ -11,7 +11,8 @@ const messages = defineMessages({
   },
   linkToPrevCourseRun: {
     id: 'course-authoring.course-optimizer.linkToPrevCourseRun',
-    defaultMessage: 'Links to previous course run',
+    defaultMessage: 'Links to previous workshop run',
+    description: '[BW Custom]',
   },
   noResultsFound: {
     id: 'course-authoring.course-optimizer.noResultsFound',
@@ -27,7 +28,8 @@ const messages = defineMessages({
   },
   lockedCheckboxLabel: {
     id: 'course-authoring.course-optimizer.lockedCheckboxLabel',
-    defaultMessage: 'Show Locked Course Files',
+    defaultMessage: 'Show Locked Workshop Files',
+    description: '[BW Custom]',
   },
   lockedLabel: {
     id: 'course-authoring.course-optimizer.lockedLabel',
@@ -35,7 +37,8 @@ const messages = defineMessages({
   },
   lockedInfoTooltip: {
     id: 'course-authoring.course-optimizer.lockedInfoTooltip',
-    defaultMessage: 'These course files are inaccessible for non-enrolled users so we cannot verify if the link can access the file.',
+    defaultMessage: 'These workshop files are inaccessible for non-enrolled users so we cannot verify if the link can access the file.',
+    description: '[BW Custom]',
   },
   brokenLabel: {
     id: 'course-authoring.course-optimizer.brokenLabel',
@@ -64,7 +67,8 @@ const messages = defineMessages({
   },
   courseUpdatesHeader: {
     id: 'course-authoring.course-optimizer.courseUpdatesHeader',
-    defaultMessage: 'Course updates',
+    defaultMessage: 'Workshop updates',
+    description: '[BW Custom]',
   },
   updateLinkError: {
     id: 'course-authoring.course-optimizer.updateLinkError',

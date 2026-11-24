@@ -7,7 +7,8 @@ const messages = defineMessages({
   },
   addNewCourseBtnText: {
     id: 'course-authoring.studio-home.add-new-course.btn.text',
-    defaultMessage: 'New course',
+    defaultMessage: 'New workshop',
+    description: '[BW Custom]',
   },
   addNewLibraryBtnText: {
     id: 'course-authoring.studio-home.add-new-library.btn.text',
@@ -19,35 +20,43 @@ const messages = defineMessages({
   },
   emailStaffBtnText: {
     id: 'course-authoring.studio-home.email-staff.btn.text',
-    defaultMessage: 'Email staff to create course',
+    defaultMessage: 'Email staff to create workshop',
+    description: '[BW Custom]',
   },
   defaultSection_1_Title: {
     id: 'course-authoring.studio-home.default-section-1.title',
-    defaultMessage: 'Are you staff on an existing {studioShortName} course?',
+    defaultMessage: 'Are you staff on an existing {studioShortName} workshop?',
+    description: '[BW Custom]',
   },
   defaultSection_1_Description: {
     id: 'course-authoring.studio-home.default-section-1.description',
-    defaultMessage: 'The course creator must give you access to the course. Contact the course creator or administrator for the course you are helping to author.',
+    defaultMessage: 'The workshop creator must give you access to the workshop. Contact the workshop creator or administrator for the workshop you are helping to author.',
+    description: '[BW Custom]',
   },
   defaultSection_2_Title: {
     id: 'course-authoring.studio-home.default-section-2.title',
-    defaultMessage: 'Create your first course',
+    defaultMessage: 'Create your first workshop',
+    description: '[BW Custom]',
   },
   defaultSection_2_Description: {
     id: 'course-authoring.studio-home.default-section-2.description',
-    defaultMessage: 'Your new course is just a click away!',
+    defaultMessage: 'Your new workshop is just a click away!',
+    description: '[BW Custom]',
   },
   btnAddNewCourseText: {
     id: 'course-authoring.studio-home.btn.add-new-course.text',
-    defaultMessage: 'Create your first course',
+    defaultMessage: 'Create your first workshop',
+    description: '[BW Custom]',
   },
   btnReRunText: {
     id: 'course-authoring.studio-home.btn.re-run.text',
-    defaultMessage: 'Re-run course',
+    defaultMessage: 'Re-run workshop',
+    description: '[BW Custom]',
   },
   btnDropDownText: {
     id: 'course-authoring.studio-home.btn.dropdown.text',
-    defaultMessage: 'Course actions',
+    defaultMessage: 'Workshop actions',
+    description: '[BW Custom]',
   },
   viewLiveBtnText: {
     id: 'course-authoring.studio-home.btn.view-live.text',
@@ -59,7 +68,8 @@ const messages = defineMessages({
   },
   organizationLabel: {
     id: 'course-authoring.studio-home.organization.label',
-    defaultMessage: 'Show all courses in organization:',
+    defaultMessage: 'Show all workshops in organization:',
+    description: '[BW Custom]',
   },
   organizationSubmitBtnText: {
     id: 'course-authoring.studio-home.organization.btn.submit.text',

@@ -3,11 +3,13 @@ import { defineMessages } from '@edx/frontend-platform/i18n';
 const messages = defineMessages({
   title1: {
     id: 'course-authoring.import.sidebar.title1',
-    defaultMessage: 'Why import a course?',
+    defaultMessage: 'Why import a workshop?',
+    description: '[BW Custom]',
   },
   description1: {
     id: 'course-authoring.import.sidebar.description1',
-    defaultMessage: 'You may want to run a new version of an existing course, or replace an existing course altogether. Or, you may have developed a course outside {studioShortName}.',
+    defaultMessage: 'You may want to run a new version of an existing workshop, or replace an existing workshop altogether. Or, you may have developed a workshop outside {studioShortName}.',
+    description: '[BW Custom]',
   },
   importedContent: {
     id: 'course-authoring.import.sidebar.importedContent',
@@ -19,11 +21,13 @@ const messages = defineMessages({
   },
   content1: {
     id: 'course-authoring.import.sidebar.content1',
-    defaultMessage: 'Course content and structure',
+    defaultMessage: 'Workshop content and structure',
+    description: '[BW Custom]',
   },
   content2: {
     id: 'course-authoring.import.sidebar.content2',
-    defaultMessage: 'Course dates',
+    defaultMessage: 'Workshop dates',
+    description: '[BW Custom]',
   },
   content3: {
     id: 'course-authoring.import.sidebar.content3',
@@ -47,19 +51,23 @@ const messages = defineMessages({
   },
   content7: {
     id: 'course-authoring.import.sidebar.content7',
-    defaultMessage: 'The course team',
+    defaultMessage: 'The workshop team',
+    description: '[BW Custom]',
   },
   warningTitle: {
     id: 'course-authoring.import.sidebar.warningTitle',
-    defaultMessage: 'Warning: importing while a course is running',
+    defaultMessage: 'Warning: importing while a workshop is running',
+    description: '[BW Custom]',
   },
   warningDescription: {
     id: 'course-authoring.import.sidebar.warningDescription',
-    defaultMessage: 'If you perform an import while your course is running, and you change the URL names (or url_name nodes) of any problem components, the student data associated with those problem components may be lost. This data includes students\' problem scores.',
+    defaultMessage: 'If you perform an import while your workshop is running, and you change the URL names (or url_name nodes) of any problem components, the student data associated with those problem components may be lost. This data includes students\' problem scores.',
+    description: '[BW Custom]',
   },
   learnMoreButtonTitle: {
     id: 'course-authoring.import.sidebar.learnMoreButtonTitle',
-    defaultMessage: 'Learn more about importing a course',
+    defaultMessage: 'Learn more about importing a workshop',
+    description: '[BW Custom]',
   },
 });
 

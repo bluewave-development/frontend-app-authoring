@@ -3,7 +3,8 @@ import { defineMessages } from '@edx/frontend-platform/i18n';
 const messages = defineMessages({
   sidebarTitleOther: {
     id: 'course-authoring.help-sidebar.other.title',
-    defaultMessage: 'Other course settings',
+    defaultMessage: 'Other workshop settings',
+    description: '[BW Custom]',
   },
   sidebarLinkToScheduleAndDetails: {
     id: 'course-authoring.help-sidebar.links.schedule-and-details',
@@ -17,8 +18,8 @@ const messages = defineMessages({
   },
   sidebarLinkToCourseTeam: {
     id: 'course-authoring.help-sidebar.links.course-team',
-    defaultMessage: 'Course team',
-    description: 'Link to Studio Course Team page',
+    defaultMessage: 'Workshop team',
+    description: '[BW Custom]Link to Studio Course Team page',
   },
   sidebarLinkToGroupConfigurations: {
     id: 'course-authoring.help-sidebar.links.group-configurations',

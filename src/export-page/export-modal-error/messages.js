@@ -7,7 +7,8 @@ const messages = defineMessages({
   },
   errorDescriptionNotUnit: {
     id: 'course-authoring.export.modal.error.description.not.unit',
-    defaultMessage: 'Your course could not be exported to XML. There is not enough information to identify the failed component. Inspect your course to identify any problematic components and try again. The raw error message is: {errorMessage}',
+    defaultMessage: 'Your workshop could not be exported to XML. There is not enough information to identify the failed component. Inspect your workshop to identify any problematic components and try again. The raw error message is: {errorMessage}',
+    description: '[BW Custom]',
   },
   errorDescriptionUnit: {
     id: 'course-authoring.export.modal.error.description.unit',
@@ -23,7 +24,8 @@ const messages = defineMessages({
   },
   errorActionButtonNotUnit: {
     id: 'course-authoring.export.modal.error.button.action.not.unit',
-    defaultMessage: 'Take me to the main course page',
+    defaultMessage: 'Take me to the main workshop page',
+    description: '[BW Custom]',
   },
   errorActionButtonUnit: {
     id: 'course-authoring.export.modal.error.button.action.unit',

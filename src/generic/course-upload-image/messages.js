@@ -15,11 +15,13 @@ const messages = defineMessages({
   },
   uploadImageDropzoneAlt: {
     id: 'course-authoring.schedule-section.introducing.upload-image.dropzone-alt',
-    defaultMessage: 'Uploaded image for course',
+    defaultMessage: 'Uploaded image for workshop',
+    description: '[BW Custom]',
   },
   uploadImageEmpty: {
     id: 'course-authoring.schedule-section.introducing.upload-image.empty',
-    defaultMessage: 'Your course currently does not have an image. Please upload one (JPEG or PNG format, and minimum suggested dimensions are 375px wide by 200px tall)',
+    defaultMessage: 'Your workshop currently does not have an image. Please upload one (JPEG or PNG format, and minimum suggested dimensions are 375px wide by 200px tall)',
+    description: '[BW Custom]',
   },
   uploadImageIconAlt: {
     id: 'course-authoring.schedule-section.introducing.upload-image.icon-alt',

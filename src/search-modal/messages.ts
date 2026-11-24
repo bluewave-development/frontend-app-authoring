@@ -3,13 +3,13 @@ import { defineMessages } from '@edx/frontend-platform/i18n';
 const messages = defineMessages({
   searchAllCourses: {
     id: 'course-authoring.course-search.searchAllCourses',
-    defaultMessage: 'All courses',
-    description: 'Option to get search results from all courses.',
+    defaultMessage: 'All workshops',
+    description: '[BW Custom]Option to get search results from all courses.',
   },
   searchThisCourse: {
     id: 'course-authoring.course-search.searchThisCourse',
-    defaultMessage: 'This course',
-    description: 'Option to limit search results to the current course only.',
+    defaultMessage: 'This workshop',
+    description: '[BW Custom]Option to limit search results to the current course only.',
   },
   title: {
     id: 'course-authoring.course-search.title',

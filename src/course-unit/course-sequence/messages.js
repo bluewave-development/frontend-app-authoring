@@ -19,7 +19,8 @@ const messages = defineMessages({
   },
   sequenceLoadFailure: {
     id: 'course-authoring.course-unit.sequence.load.failure',
-    defaultMessage: 'There was an error loading this course.',
+    defaultMessage: 'There was an error loading this workshop.',
+    description: '[BW Custom]',
   },
   sequenceNoContent: {
     id: 'course-authoring.course-unit.sequence.no.content',

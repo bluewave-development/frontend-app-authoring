@@ -3,7 +3,8 @@ import { defineMessages } from '@edx/frontend-platform/i18n';
 const messages = defineMessages({
   exportedDataTitle: {
     id: 'course-authoring.export.footer.exportedData.title',
-    defaultMessage: 'Data exported with your course:',
+    defaultMessage: 'Data exported with your workshop:',
+    description: '[BW Custom]',
   },
   exportedDataItem1: {
     id: 'course-authoring.export.footer.exportedData.item.1',
@@ -11,11 +12,13 @@ const messages = defineMessages({
   },
   exportedDataItem2: {
     id: 'course-authoring.export.footer.exportedData.item.2',
-    defaultMessage: 'Course content (all sections, sub-sections, and units)',
+    defaultMessage: 'Workshop content (all sections, sub-sections, and units)',
+    description: '[BW Custom]',
   },
   exportedDataItem3: {
     id: 'course-authoring.export.footer.exportedData.item.3',
-    defaultMessage: 'Course structure',
+    defaultMessage: 'Workshop structure',
+    description: '[BW Custom]',
   },
   exportedDataItem4: {
     id: 'course-authoring.export.footer.exportedData.item.4',
@@ -27,15 +30,18 @@ const messages = defineMessages({
   },
   exportedDataItem6: {
     id: 'course-authoring.export.footer.exportedData.item.6',
-    defaultMessage: 'Course assets',
+    defaultMessage: 'Workshop assets',
+    description: '[BW Custom]',
   },
   exportedDataItem7: {
     id: 'course-authoring.export.footer.exportedData.item.7',
-    defaultMessage: 'Course settings',
+    defaultMessage: 'Workshop settings',
+    description: '[BW Custom]',
   },
   notExportedDataTitle: {
     id: 'course-authoring.export.footer.notExportedData.title',
-    defaultMessage: 'Data not exported with your course:',
+    defaultMessage: 'Data not exported with your workshop:',
+    description: '[BW Custom]',
   },
   notExportedDataItem1: {
     id: 'course-authoring.export.footer.notExportedData.item.1',
@@ -43,7 +49,8 @@ const messages = defineMessages({
   },
   notExportedDataItem2: {
     id: 'course-authoring.export.footer.notExportedData.item.2',
-    defaultMessage: 'Course team data',
+    defaultMessage: 'Workshop team data',
+    description: '[BW Custom]',
   },
   notExportedDataItem3: {
     id: 'course-authoring.export.footer.notExportedData.item.3',

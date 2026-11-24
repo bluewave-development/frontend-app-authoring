@@ -7,15 +7,18 @@ const messages = defineMessages({
   },
   requirementsEntranceCollapseTitle: {
     id: 'course-authoring.schedule-section.requirements.entrance.collapse.title',
-    defaultMessage: 'Require students to pass an exam before beginning the course.',
+    defaultMessage: 'Require students to pass an exam before beginning the workshop.',
+    description: '[BW Custom]',
   },
   requirementsEntranceCollapseParagraph: {
     id: 'course-authoring.schedule-section.requirements.entrance.collapse.paragraph',
-    defaultMessage: 'You can now view and author your course entrance exam from the {hyperlink}.',
+    defaultMessage: 'You can now view and author your workshop entrance exam from the {hyperlink}.',
+    description: '[BW Custom]',
   },
   requirementsEntranceCollapseHyperlink: {
     id: 'course-authoring.schedule-section.requirements.entrance.collapse.hyperlink',
-    defaultMessage: 'course outline',
+    defaultMessage: 'workshop outline',
+    description: '[BW Custom]',
   },
 });
 

@@ -31,7 +31,8 @@ const messages = defineMessages({
   },
   alertProctoringError: {
     id: 'course-authoring.advanced-settings.alert.proctoring.error',
-    defaultMessage: 'This course has protected exam setting that are incomplete or invalid.',
+    defaultMessage: 'This workshop has protected exam setting that are incomplete or invalid.',
+    description: '[BW Custom]',
   },
   alertProctoringErrorDescriptions: {
     id: 'course-authoring.advanced-settings.alert.proctoring.error.descriptions',

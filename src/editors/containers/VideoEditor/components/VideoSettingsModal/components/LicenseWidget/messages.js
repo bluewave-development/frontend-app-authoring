@@ -29,8 +29,8 @@ const messages = defineMessages({
   },
   deleteLicenseSelection: {
     id: 'authoring.videoeditor.license.deleteLicenseSelection',
-    defaultMessage: 'Clear and apply the course-level license',
-    description: 'Message presented to user for action to delete license selection',
+    defaultMessage: 'Clear and apply the workshop-level license',
+    description: '[BW Custom]Message presented to user for action to delete license selection',
   },
   allRightsReservedIconsLabel: {
     id: 'authoring.videoeditor.license.allRightsReservedIcons.label',
@@ -49,13 +49,13 @@ const messages = defineMessages({
   },
   courseLevelDescription: {
     id: 'authoring.videoeditor.license.courseLevelDescription.helperText',
-    defaultMessage: 'This license currently set at the course level',
-    description: 'Helper text for license type when using course license',
+    defaultMessage: 'This license currently set at the workshop level',
+    description: '[BW Custom]Helper text for license type when using course license',
   },
   courseLicenseDescription: {
     id: 'authoring.videoeditor.license.courseLicenseDescription.message',
-    defaultMessage: 'Licenses set at the course level appear at the bottom of courseware pages within your course.',
-    description: 'Message explaining where course level licenses are set',
+    defaultMessage: 'Licenses set at the workshop level appear at the bottom of courseware pages within your workshop.',
+    description: '[BW Custom]Message explaining where course level licenses are set',
   },
   libraryLevelDescription: {
     id: 'authoring.videoeditor.license.libraryLevelDescription.helperText',
@@ -74,8 +74,8 @@ const messages = defineMessages({
   },
   defaultLicenseDescription: {
     id: 'authoring.videoeditor.license.defaultLicenseDescription.message',
-    defaultMessage: 'When a video has a different license than the course as a whole, learners see the license at the bottom right of the video player.',
-    description: 'Message explaining where video specific licenses are seen by users',
+    defaultMessage: 'When a video has a different license than the workshop as a whole, learners see the license at the bottom right of the video player.',
+    description: '[BW Custom]Message explaining where video specific licenses are seen by users',
   },
   attributionCheckboxLabel: {
     id: 'authoring.videoeditor.license.attributionCheckboxLabel',

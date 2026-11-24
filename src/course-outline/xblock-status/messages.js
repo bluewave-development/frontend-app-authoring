@@ -67,7 +67,8 @@ const messages = defineMessages({
   },
   hiddenAfterEndDate: {
     id: 'course-authoring.course-outline.xblock-status.hiddenAfterEndDate.text',
-    defaultMessage: 'Subsection is hidden after course end date',
+    defaultMessage: 'Subsection is hidden after workshop end date',
+    description: '[BW Custom]',
   },
   hiddenAfterDueDate: {
     id: 'course-authoring.course-outline.xblock-status.hiddenAfterDueDate.text',

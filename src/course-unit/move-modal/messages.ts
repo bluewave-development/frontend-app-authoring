@@ -18,8 +18,8 @@ const messages = defineMessages({
   },
   moveModalBreadcrumbsBaseCategory: {
     id: 'course-authoring.course-unit.xblock.move.modal.breadcrumbs.core.category.text',
-    defaultMessage: 'Course Outline',
-    description: 'Text for the core breadcrumbs item in move modal of an XBlock',
+    defaultMessage: 'Workshop Outline',
+    description: '[BW Custom]Text for the core breadcrumbs item in move modal of an XBlock',
   },
   moveModalBreadcrumbsSections: {
     id: 'course-authoring.course-unit.xblock.move.modal.breadcrumbs.sections.text',
@@ -48,8 +48,8 @@ const messages = defineMessages({
   },
   moveModalBreadcrumbsLabel: {
     id: 'course-authoring.course-unit.xblock.move.modal.breadcrumbs.label.text',
-    defaultMessage: 'Course Outline breadcrumb',
-    description: 'Text for the breadcrumbs label in move modal of an XBlock',
+    defaultMessage: 'Workshop Outline breadcrumb',
+    description: '[BW Custom]Text for the breadcrumbs label in move modal of an XBlock',
   },
   moveModalEmptyCategoryText: {
     id: 'course-authoring.course-unit.xblock.move.modal.category.empty.text',

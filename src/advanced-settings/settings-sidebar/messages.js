@@ -7,7 +7,8 @@ const messages = defineMessages({
   },
   aboutDescription1: {
     id: 'course-authoring.advanced-settings.sidebar.about.description-1',
-    defaultMessage: 'Advanced settings control specific course functionality. On this page, you can edit manual policies, which are JSON-based key and value pairs that control specific course settings.',
+    defaultMessage: 'Advanced settings control specific workshop functionality. On this page, you can edit manual policies, which are JSON-based key and value pairs that control specific workshop settings.',
+    description: '[BW Custom]',
   },
   aboutDescription2: {
     id: 'course-authoring.advanced-settings.sidebar.about.description-2',
@@ -15,7 +16,8 @@ const messages = defineMessages({
   },
   other: {
     id: 'course-authoring.advanced-settings.sidebar.other.title',
-    defaultMessage: 'Other course settings',
+    defaultMessage: 'Other workshop settings',
+    description: '[BW Custom]',
   },
   otherCourseSettingsLinkToScheduleAndDetails: {
     id: 'course-authoring.advanced-settings.sidebar.links.schedule-and-details',
@@ -29,8 +31,8 @@ const messages = defineMessages({
   },
   otherCourseSettingsLinkToCourseTeam: {
     id: 'course-authoring.advanced-settings.sidebar.links.course-team',
-    defaultMessage: 'Course team',
-    description: 'Link to Studio Course team page',
+    defaultMessage: 'Workshop team',
+    description: '[BW Custom]Link to Studio Course team page',
   },
   otherCourseSettingsLinkToGroupConfigurations: {
     id: 'course-authoring.advanced-settings.sidebar.links.group-configurations',

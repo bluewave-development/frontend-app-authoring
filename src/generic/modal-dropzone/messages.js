@@ -8,8 +8,8 @@ const messages = defineMessages({
   },
   uploadImageDropzoneAlt: {
     id: 'course-authoring.certificates.modal-dropzone.dropzone-alt',
-    defaultMessage: 'Uploaded image for course certificate',
-    description: 'Description for the uploaded image',
+    defaultMessage: 'Uploaded image for workshop certificate',
+    description: '[BW Custom]Description for the uploaded image',
   },
   uploadImageValidationText: {
     id: 'course-authoring.certificates.modal-dropzone.validation.text',

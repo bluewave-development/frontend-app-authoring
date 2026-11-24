@@ -1,8 +1,8 @@
 const descriptions = {
   title: {
     id: 'course-authoring.textbooks.empty-placeholder.title',
-    defaultMessage: 'You haven\'t added any textbooks to this course yet.',
-    description: 'Message displayed when no textbooks are added to the course',
+    defaultMessage: 'You haven\'t added any textbooks to this workshop yet.',
+    description: '[BW Custom]Message displayed when no textbooks are added to the course',
   },
   button: {
     id: 'course-authoring.textbooks.empty-placeholder.button.new-textbook',

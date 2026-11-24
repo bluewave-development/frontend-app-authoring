@@ -8,8 +8,8 @@ const messages = defineMessages({
   },
   workingWithCertificatesFirstParagraph: {
     id: 'course-authoring.certificates.sidebar.working-with-certificates.first-paragraph',
-    defaultMessage: 'Specify a course title to use on the certificate if the course\'s official title is too long to be displayed well.',
-    description: 'Instructions for specifying a course title for the certificate',
+    defaultMessage: 'Specify a workshop title to use on the certificate if the workshop\'s official title is too long to be displayed well.',
+    description: '[BW Custom]Instructions for specifying a course title for the certificate',
   },
   workingWithCertificatesSecondParagraph: {
     id: 'course-authoring.certificates.sidebar.working-with-certificates.second-paragraph',
@@ -23,8 +23,8 @@ const messages = defineMessages({
   },
   workingWithCertificatesThirdParagraph: {
     id: 'course-authoring.certificates.sidebar.working-with-certificates.third-paragraph',
-    defaultMessage: 'To view a sample certificate, choose a course mode and select {strongText}.',
-    description: 'Instructions on how to view a sample certificate',
+    defaultMessage: 'To view a sample certificate, choose a workshop mode and select {strongText}.',
+    description: '[BW Custom]Instructions on how to view a sample certificate',
   },
   workingWithCertificatesThirdParagraph_strong: {
     id: 'course-authoring.certificates.sidebar.working-with-certificates.third-paragraph.strong',
@@ -38,8 +38,8 @@ const messages = defineMessages({
   },
   issuingCertificatesFirstParagraph: {
     id: 'course-authoring.certificates.sidebar.issuing-certificates.first-paragraph',
-    defaultMessage: 'To begin issuing course certificates, a course team member with either the Staff or Admin role selects {strongText}. Only course team members with these roles can edit or delete an activated certificate.',
-    description: 'Instructions for issuing course certificates and the roles required to edit or delete certificates',
+    defaultMessage: 'To begin issuing workshop certificates, a workshop team member with either the Staff or Admin role selects {strongText}. Only workshop team members with these roles can edit or delete an activated certificate.',
+    description: '[BW Custom]Instructions for issuing course certificates and the roles required to edit or delete certificates',
   },
   issuingCertificatesFirstParagraph_strong: {
     id: 'course-authoring.certificates.sidebar.issuing-certificates.first-paragraph.strong',
@@ -48,8 +48,8 @@ const messages = defineMessages({
   },
   issuingCertificatesSecondParagraph: {
     id: 'course-authoring.certificates.sidebar.issuing-certificates.second-paragraph',
-    defaultMessage: '{strongText} delete certificates after a course has started; learners who have already earned certificates will no longer be able to access them.',
-    description: 'A warning against deleting certificates once a course has started, noting the impact on learners',
+    defaultMessage: '{strongText} delete certificates after a workshop has started; learners who have already earned certificates will no longer be able to access them.',
+    description: '[BW Custom]A warning against deleting certificates once a course has started, noting the impact on learners',
   },
   issuingCertificatesSecondParagraph_strong: {
     id: 'course-authoring.certificates.sidebar.issuing-certificates.second-paragraph.strong',

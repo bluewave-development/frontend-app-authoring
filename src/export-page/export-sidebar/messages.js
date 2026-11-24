@@ -3,11 +3,13 @@ import { defineMessages } from '@edx/frontend-platform/i18n';
 const messages = defineMessages({
   title1: {
     id: 'course-authoring.export.sidebar.title1',
-    defaultMessage: 'Why export a course?',
+    defaultMessage: 'Why export a workshop?',
+    description: '[BW Custom]',
   },
   description1: {
     id: 'course-authoring.export.sidebar.description1',
-    defaultMessage: 'You may want to edit the XML in your course directly, outside of {studioShortName}. You may want to create a backup copy of your course. Or, you may want to create a copy of your course that you can later import into another course instance and customize.',
+    defaultMessage: 'You may want to edit the XML in your workshop directly, outside of {studioShortName}. You may want to create a backup copy of your workshop. Or, you may want to create a copy of your workshop that you can later import into another workshop instance and customize.',
+    description: '[BW Custom]',
   },
   exportedContent: {
     id: 'course-authoring.export.sidebar.exportedContent',
@@ -19,11 +21,13 @@ const messages = defineMessages({
   },
   content1: {
     id: 'course-authoring.export.sidebar.content1',
-    defaultMessage: 'Course content and structure',
+    defaultMessage: 'Workshop content and structure',
+    description: '[BW Custom]',
   },
   content2: {
     id: 'course-authoring.export.sidebar.content2',
-    defaultMessage: 'Course dates',
+    defaultMessage: 'Workshop dates',
+    description: '[BW Custom]',
   },
   content3: {
     id: 'course-authoring.export.sidebar.content3',
@@ -47,7 +51,8 @@ const messages = defineMessages({
   },
   content7: {
     id: 'course-authoring.export.sidebar.content7',
-    defaultMessage: 'The course team',
+    defaultMessage: 'The workshop team',
+    description: '[BW Custom]',
   },
   openDownloadFile: {
     id: 'course-authoring.export.sidebar.openDownloadFile',
@@ -55,11 +60,13 @@ const messages = defineMessages({
   },
   openDownloadFileDescription: {
     id: 'course-authoring.export.sidebar.openDownloadFileDescription',
-    defaultMessage: 'Use an archive program to extract the data from the .tar.gz file. Extracted data includes the course.xml file, as well as subfolders that contain course content.',
+    defaultMessage: 'Use an archive program to extract the data from the .tar.gz file. Extracted data includes the workshop.xml file, as well as subfolders that contain workshop content.',
+    description: '[BW Custom]',
   },
   learnMoreButtonTitle: {
     id: 'course-authoring.export.sidebar.learnMoreButtonTitle',
-    defaultMessage: 'Learn more about exporting a course',
+    defaultMessage: 'Learn more about exporting a workshop',
+    description: '[BW Custom]',
   },
 });
 

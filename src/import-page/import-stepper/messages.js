@@ -35,11 +35,13 @@ const messages = defineMessages({
   },
   stepperUpdatingDescription: {
     id: 'course-authoring.import.stepper.description.updating',
-    defaultMessage: 'Integrating your imported content into this course. This process might take longer with larger courses.',
+    defaultMessage: 'Integrating your imported content into this workshop. This process might take longer with larger workshops.',
+    description: '[BW Custom]',
   },
   stepperSuccessDescription: {
     id: 'course-authoring.import.stepper.description.success',
-    defaultMessage: 'Your imported content has now been integrated into this course',
+    defaultMessage: 'Your imported content has now been integrated into this workshop',
+    description: '[BW Custom]',
   },
   viewOutlineButton: {
     id: 'course-authoring.import.stepper.button.outline',
@@ -47,11 +49,13 @@ const messages = defineMessages({
   },
   defaultErrorMessage: {
     id: 'course-authoring.import.stepper.error.default',
-    defaultMessage: 'Error importing course',
+    defaultMessage: 'Error importing workshop',
+    description: '[BW Custom]',
   },
   stepperHeaderTitle: {
     id: 'course-authoring.import.stepper.header.title',
-    defaultMessage: 'Course import status',
+    defaultMessage: 'Workshop import status',
+    description: '[BW Custom]',
   },
 });
 

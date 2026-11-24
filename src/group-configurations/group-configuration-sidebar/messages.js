@@ -8,13 +8,13 @@ const messages = defineMessages({
   },
   aboutDescription_1: {
     id: 'course-authoring.group-configurations.sidebar.about.description-1',
-    defaultMessage: 'If you have cohorts enabled in your course, you can use content groups to create cohort-specific courseware. In other words, you can customize the content that particular cohorts see in your course.',
-    description: 'First description for the content groups section in the sidebar.',
+    defaultMessage: 'If you have cohorts enabled in your workshop, you can use content groups to create cohort-specific courseware. In other words, you can customize the content that particular cohorts see in your workshop.',
+    description: '[BW Custom]First description for the content groups section in the sidebar.',
   },
   aboutDescription_2: {
     id: 'course-authoring.group-configurations.sidebar.about.description-2',
-    defaultMessage: 'Each content group that you create can be associated with one or more cohorts. In addition to making course content available to all learners, you can restrict access to some content to learners in specific content groups. Only learners in the cohorts that are associated with the specified content groups see the additional content.',
-    description: 'Second description for the content groups section in the sidebar.',
+    defaultMessage: 'Each content group that you create can be associated with one or more cohorts. In addition to making workshop content available to all learners, you can restrict access to some content to learners in specific content groups. Only learners in the cohorts that are associated with the specified content groups see the additional content.',
+    description: '[BW Custom]Second description for the content groups section in the sidebar.',
   },
   aboutDescription_3: {
     id: 'course-authoring.group-configurations.sidebar.about.description-3',
@@ -33,8 +33,8 @@ const messages = defineMessages({
   },
   about_2_description_1: {
     id: 'course-authoring.group-configurations.sidebar.about-2.description-1',
-    defaultMessage: 'Use experiment group configurations if you are conducting content experiments, also known as A/B testing, in your course. Experiment group configurations define how many groups of learners are in a content experiment. When you create a content experiment for a course, you select the group configuration to use.',
-    description: 'First description for the experiment group configurations section in the sidebar.',
+    defaultMessage: 'Use experiment group configurations if you are conducting content experiments, also known as A/B testing, in your workshop. Experiment group configurations define how many groups of learners are in a content experiment. When you create a content experiment for a workshop, you select the group configuration to use.',
+    description: '[BW Custom]First description for the experiment group configurations section in the sidebar.',
   },
   about_2_description_2: {
     id: 'course-authoring.group-configurations.sidebar.about-2.description-2',
@@ -53,18 +53,18 @@ const messages = defineMessages({
   },
   about_3_description_1: {
     id: 'course-authoring.group-configurations.sidebar.about-3.description-1',
-    defaultMessage: 'Enrollment track groups allow you to offer different course content to learners in each enrollment track. Learners enrolled in each enrollment track in your course are automatically included in the corresponding enrollment track group.',
-    description: 'First description for the enrollment track groups section in the sidebar.',
+    defaultMessage: 'Enrollment track groups allow you to offer different workshop content to learners in each enrollment track. Learners enrolled in each enrollment track in your workshop are automatically included in the corresponding enrollment track group.',
+    description: '[BW Custom]First description for the enrollment track groups section in the sidebar.',
   },
   about_3_description_2: {
     id: 'course-authoring.group-configurations.sidebar.about-3.description-2',
-    defaultMessage: 'On unit pages in the course outline, you can restrict access to components to learners based on their enrollment track.',
-    description: 'Second description for the enrollment track groups section in the sidebar.',
+    defaultMessage: 'On unit pages in the workshop outline, you can restrict access to components to learners based on their enrollment track.',
+    description: '[BW Custom]Second description for the enrollment track groups section in the sidebar.',
   },
   about_3_description_3: {
     id: 'course-authoring.group-configurations.sidebar.about-3.description-3',
-    defaultMessage: 'You cannot edit enrollment track groups, but you can expand each group to view details of the course content that is designated for learners in the group.',
-    description: 'Third description for the enrollment track groups section in the sidebar. Mentions the limitations and options for managing enrollment track groups.',
+    defaultMessage: 'You cannot edit enrollment track groups, but you can expand each group to view details of the workshop content that is designated for learners in the group.',
+    description: '[BW Custom]Third description for the enrollment track groups section in the sidebar. Mentions the limitations and options for managing enrollment track groups.',
   },
   aboutDescription_strong_edit: {
     id: 'course-authoring.group-configurations.sidebar.about.description.strong-edit',

@@ -7,7 +7,8 @@ const messages = defineMessages({
   },
   headingTitle: {
     id: 'course-authoring.export.heading.title',
-    defaultMessage: 'Course export',
+    defaultMessage: 'Workshop export',
+    description: '[BW Custom]',
   },
   headingSubtitle: {
     id: 'course-authoring.export.heading.subtitle',
@@ -15,19 +16,23 @@ const messages = defineMessages({
   },
   description1: {
     id: 'course-authoring.export.description1',
-    defaultMessage: 'You can export courses and edit them outside of {studioShortName}. The exported file is a .tar.gz file (that is, a .tar file compressed with GNU Zip) that contains the course structure and content. You can also re-import courses that you\'ve exported.',
+    defaultMessage: 'You can export workshops and edit them outside of {studioShortName}. The exported file is a .tar.gz file (that is, a .tar file compressed with GNU Zip) that contains the workshop structure and content. You can also re-import workshops that you\'ve exported.',
+    description: '[BW Custom]',
   },
   description2: {
     id: 'course-authoring.export.description2',
-    defaultMessage: 'Caution: When you export a course, information such as MATLAB API keys, LTI passports, annotation secret token strings, and annotation storage URLs are included in the exported data. If you share your exported files, you may also be sharing sensitive or license-specific information.',
+    defaultMessage: 'Caution: When you export a workshop, information such as MATLAB API keys, LTI passports, annotation secret token strings, and annotation storage URLs are included in the exported data. If you share your exported files, you may also be sharing sensitive or license-specific information.',
+    description: '[BW Custom]',
   },
   titleUnderButton: {
     id: 'course-authoring.export.title-under-button',
-    defaultMessage: 'Export my course content',
+    defaultMessage: 'Export my workshop content',
+    description: '[BW Custom]',
   },
   buttonTitle: {
     id: 'course-authoring.export.button.title',
-    defaultMessage: 'Export course content',
+    defaultMessage: 'Export workshop content',
+    description: '[BW Custom]',
   },
 });
 

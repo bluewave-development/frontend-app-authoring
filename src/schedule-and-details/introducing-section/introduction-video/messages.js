@@ -3,7 +3,8 @@ import { defineMessages } from '@edx/frontend-platform/i18n';
 const messages = defineMessages({
   courseIntroductionVideoLabel: {
     id: 'course-authoring.schedule-section.introducing.introduction-video.label',
-    defaultMessage: 'Course introduction video',
+    defaultMessage: 'Workshop introduction video',
+    description: '[BW Custom]',
   },
   courseIntroductionVideoDelete: {
     id: 'course-authoring.schedule-section.introducing.introduction-video.delete',

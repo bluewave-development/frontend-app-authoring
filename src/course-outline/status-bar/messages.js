@@ -27,7 +27,8 @@ const messages = defineMessages({
   },
   highlightEmailsTitle: {
     id: 'course-authoring.course-outline.status-bar.highlight-emails',
-    defaultMessage: 'Course highlight emails',
+    defaultMessage: 'Workshop highlight emails',
+    description: '[BW Custom]',
   },
   highlightEmailsButton: {
     id: 'course-authoring.course-outline.status-bar.highlight-emails.button',
@@ -43,8 +44,8 @@ const messages = defineMessages({
   },
   courseTagsTitle: {
     id: 'course-authoring.course-outline.status-bar.course-tags',
-    defaultMessage: 'Course tags',
-    description: 'Course tags header in course outline',
+    defaultMessage: 'Workshop tags',
+    description: '[BW Custom]Course tags header in course outline',
   },
   courseManageTagsLink: {
     id: 'course-authoring.course-outline.status-bar.course-manage-tags-link',

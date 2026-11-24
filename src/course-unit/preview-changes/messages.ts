@@ -68,8 +68,8 @@ const messages = defineMessages({
   },
   updateToPublishedLibraryContentBody: {
     id: 'course-authoring.review-tab.preview.update-to-published.modal.body',
-    defaultMessage: 'Updating this block will discard local changes. Any edits made within this course will be discarded, and cannot be recovered',
-    description: 'Body of the modal to update a content to the published library content',
+    defaultMessage: 'Updating this block will discard local changes. Any edits made within this workshop will be discarded, and cannot be recovered',
+    description: '[BW Custom]Body of the modal to update a content to the published library content',
   },
   updateToPublishedLibraryContentConfirm: {
     id: 'course-authoring.review-tab.preview.update-to-published.modal.confirm',
@@ -78,18 +78,18 @@ const messages = defineMessages({
   },
   keepCourseContentButton: {
     id: 'course-authoring.review-tab.preview.keep-course-content.button.text',
-    defaultMessage: 'Keep course content',
-    description: 'Label of the button to keep the content of a course component',
+    defaultMessage: 'Keep workshop content',
+    description: '[BW Custom]Label of the button to keep the content of a course component',
   },
   keepCourseContentTitle: {
     id: 'course-authoring.review-tab.preview.keep-course-content.modal.title',
-    defaultMessage: 'Keep course content?',
-    description: 'Title of the modal to keep the content of a course component',
+    defaultMessage: 'Keep workshop content?',
+    description: '[BW Custom]Title of the modal to keep the content of a course component',
   },
   keepCourseContentBody: {
     id: 'course-authoring.review-tab.preview.keep-course-content.modal.body',
-    defaultMessage: 'This will keep the locally edited course content. If the component is published again in its library, you can choose to update to published library content',
-    description: 'Body of the modal to keep the content of a course component',
+    defaultMessage: 'This will keep the locally edited workshop content. If the component is published again in its library, you can choose to update to published library content',
+    description: '[BW Custom]Body of the modal to keep the content of a course component',
   },
 });
 

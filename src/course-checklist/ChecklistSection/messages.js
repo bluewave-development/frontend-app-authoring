@@ -8,13 +8,13 @@ const messages = defineMessages({
   },
   welcomeMessageLongDescription: {
     id: 'welcomeMessageLongDescription',
-    defaultMessage: 'Personally welcome learners into your course and prepare learners for a positive course experience.',
-    description: 'Description for a section that prompts a user to enter a welcome message for a course',
+    defaultMessage: 'Personally welcome learners into your workshop and prepare learners for a positive workshop experience.',
+    description: '[BW Custom]Description for a section that prompts a user to enter a welcome message for a course',
   },
   gradingPolicyShortDescription: {
     id: 'gradingPolicyShortDescription',
-    defaultMessage: 'Create your course grading policy',
-    description: 'Label for a section that describes a grading policy for a course',
+    defaultMessage: 'Create your workshop grading policy',
+    description: '[BW Custom]Label for a section that describes a grading policy for a course',
   },
   gradingPolicyLongDescription: {
     id: 'gradingPolicyLongDescription',
@@ -38,13 +38,13 @@ const messages = defineMessages({
   },
   courseDatesShortDescription: {
     id: 'courseDatesShortDescription',
-    defaultMessage: 'Set important course dates',
-    description: 'Label for a section that describes a certificate for completing a course',
+    defaultMessage: 'Set important workshop dates',
+    description: '[BW Custom]Label for a section that describes a certificate for completing a course',
   },
   courseDatesLongDescription: {
     id: 'courseDatesLongDescription',
-    defaultMessage: 'Establish your course schedule, including when the course starts and ends.',
-    description: 'Description for a section that prompts a user to set up a course schedule',
+    defaultMessage: 'Establish your workshop schedule, including when the workshop starts and ends.',
+    description: '[BW Custom]Description for a section that prompts a user to set up a course schedule',
   },
   assignmentDeadlinesShortDescription: {
     id: 'assignmentDeadlinesShortDescription',
@@ -53,13 +53,13 @@ const messages = defineMessages({
   },
   assignmentDeadlinesLongDescription: {
     id: 'assignmentDeadlinesLongDescription',
-    defaultMessage: 'Ensure all assignment deadlines are between course start and end dates.',
-    description: 'Description for a section that prompts a user to enter course assignment deadlines',
+    defaultMessage: 'Ensure all assignment deadlines are between workshop start and end dates.',
+    description: '[BW Custom]Description for a section that prompts a user to enter course assignment deadlines',
   },
   assignmentDeadlinesComment: {
     id: 'assignmentDeadlinesComment',
-    defaultMessage: 'The following assignments have deadlines that do not fall between course start and end date:',
-    description: 'Description for a section that displays which assignments are outside of a course\'s start and end date',
+    defaultMessage: 'The following assignments have deadlines that do not fall between workshop start and end date:',
+    description: '[BW Custom]Description for a section that displays which assignments are outside of a course\'s start and end date',
   },
   videoDurationShortDescription: {
     id: 'videoDurationShortDescription',
@@ -68,8 +68,8 @@ const messages = defineMessages({
   },
   videoDurationLongDescription: {
     id: 'videoDurationLongDescription',
-    defaultMessage: 'Learners engage best with short videos followed by opportunities to practice. Ensure that 80% or more of course videos are less than 10 minutes long.',
-    description: 'Description for a section that prompts a user to follow best practices for video length',
+    defaultMessage: 'Learners engage best with short videos followed by opportunities to practice. Ensure that 80% or more of workshop videos are less than 10 minutes long.',
+    description: '[BW Custom]Description for a section that prompts a user to follow best practices for video length',
   },
   diverseSequencesShortDescription: {
     id: 'diverseSequencesShortDescription',
@@ -88,8 +88,8 @@ const messages = defineMessages({
   },
   weeklyHighlightsLongDescription: {
     id: 'weeklyHighlightsLongDescription',
-    defaultMessage: 'Enable and specify weekly highlights to keep learners engaged and on track in your course.',
-    description: 'Description for a section that prompts a user to follow best practices for course weekly highlights',
+    defaultMessage: 'Enable and specify weekly highlights to keep learners engaged and on track in your workshop.',
+    description: '[BW Custom]Description for a section that prompts a user to follow best practices for course weekly highlights',
   },
   unitDepthShortDescription: {
     id: 'unitDepthShortDescription',
@@ -98,8 +98,8 @@ const messages = defineMessages({
   },
   unitDepthLongDescription: {
     id: 'unitDepthLongDescription',
-    defaultMessage: 'Breaking up course content into manageable pieces promotes learner engagement. We recommend units contain no more than three components.',
-    description: 'Description for a section that prompts a user to follow best practices for course unit depth',
+    defaultMessage: 'Breaking up workshop content into manageable pieces promotes learner engagement. We recommend units contain no more than three components.',
+    description: '[BW Custom]Description for a section that prompts a user to follow best practices for course unit depth',
   },
   proctoringEmailShortDescription: {
     id: 'proctoringEmailShortDescription',
@@ -108,8 +108,8 @@ const messages = defineMessages({
   },
   proctoringEmailLongDescription: {
     id: 'proctoringEmailLongDescription',
-    defaultMessage: 'Courses using Proctortrack require an escalation email. Ensure learners and Support can contact your course team regarding proctoring issues (e.g. appeals, exam resets, etc).',
-    description: 'Description for a section that prompts the user to add a Proctortrack escalation email for the course',
+    defaultMessage: 'Workshops using Proctortrack require an escalation email. Ensure learners and Support can contact your workshop team regarding proctoring issues (e.g. appeals, exam resets, etc).',
+    description: '[BW Custom]Description for a section that prompts the user to add a Proctortrack escalation email for the course',
   },
   updateLinkLabel: {
     id: 'updateLinkLabel',

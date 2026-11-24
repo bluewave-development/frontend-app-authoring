@@ -99,11 +99,11 @@ const messages = defineMessages({
   lockFileTooltipContent: {
     id: 'course-authoring.files-and-uploads.file-info.lockFile.tooltip.content',
     defaultMessage: `By default, anyone can access a file you upload if
-      they know the web URL, even if they are not enrolled in your course.
+      they know the web URL, even if they are not enrolled in your workshop.
       You can prevent outside access to a file by locking the file. When
       you lock a file, the web URL only allows learners who are enrolled
-      in your course and signed in to access the file.`,
-    description: 'Tooltip message for the lock icon in the table view of files',
+      in your workshop and signed in to access the file.`,
+    description: '[BW Custom]Tooltip message for the lock icon in the table view of files',
   },
   unlockMenuTitle: {
     id: 'course-authoring.files-and-uploads.cardMenu.unlockTitle',
@@ -134,15 +134,15 @@ const messages = defineMessages({
     id: 'course-authoring.files-and-uploads.deleteConfirmation.message',
     defaultMessage: `
       Are you sure you want to delete {fileNumber, plural, one {{fileName}} other {{fileNumber} {fileType}s}}?
-      This action cannot be undone and may break your course if the {fileNumber, plural, one {{fileType} is} other {{fileType}s are}}
-      used in the course content, advanced settings, updates, or schedule and details.
+      This action cannot be undone and may break your workshop if the {fileNumber, plural, one {{fileType} is} other {{fileType}s are}}
+      used in the workshop content, advanced settings, updates, or schedule and details.
     `,
-    description: 'Message presented to user listing the number of files they are attempting to delete in the delete confirmation modal',
+    description: '[BW Custom]Message presented to user listing the number of files they are attempting to delete in the delete confirmation modal',
   },
   deleteConfirmationUsageMessage: {
     id: 'course-authoring.files-and-uploads.deleteConfirmation.usage-message',
-    defaultMessage: 'The following {fileNumber, plural, one {{fileType} is} other {{fileType}s are}} used in course content. Consider updating the content before deleting.',
-    description: 'Message listing where the files the user is attempting to delete are used in the course',
+    defaultMessage: 'The following {fileNumber, plural, one {{fileType} is} other {{fileType}s are}} used in workshop content. Consider updating the content before deleting.',
+    description: '[BW Custom]Message listing where the files the user is attempting to delete are used in the course',
   },
   deleteFileButtonLabel: {
     id: 'course-authoring.files-and-uploads.deleteConfirmation.deleteFile.label',

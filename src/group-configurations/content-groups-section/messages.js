@@ -63,8 +63,8 @@ const messages = defineMessages({
   },
   courseOutline: {
     id: 'course-authoring.group-configurations.container.course-outline',
-    defaultMessage: 'Course outline',
-    description: 'Label for the course outline link.',
+    defaultMessage: 'Workshop outline',
+    description: '[BW Custom]Label for the course outline link.',
   },
   actionEdit: {
     id: 'course-authoring.group-configurations.container.action.edit',

@@ -3,18 +3,18 @@ import { defineMessages } from '@edx/frontend-platform/i18n';
 const messages = defineMessages({
   configurationErrorTitle: {
     id: 'course-authoring.course-outline.page-alerts.configurationErrorTitle',
-    defaultMessage: 'This course was created as a re-run. Some manual configuration is needed.',
-    description: 'Configuration error alert title in course outline.',
+    defaultMessage: 'This workshop was created as a re-run. Some manual configuration is needed.',
+    description: '[BW Custom]Configuration error alert title in course outline.',
   },
   configurationErrorText: {
     id: 'course-authoring.course-outline.page-alerts.configurationErrorText',
-    defaultMessage: 'Be sure to review and reset all dates, including the Course Start Date; set up the course team; review course updates and other assets for dated material; and seed the discussions and wiki.',
-    description: 'Configuration error alert body in course outline.',
+    defaultMessage: 'Be sure to review and reset all dates, including the Workshop Start Date; set up the workshop team; review workshop updates and other assets for dated material; and seed the discussions and wiki.',
+    description: '[BW Custom]Configuration error alert body in course outline.',
   },
   discussionNotificationText: {
     id: 'course-authoring.course-outline.page-alerts.discussionNotificationText',
-    defaultMessage: 'This course run is using an upgraded version of {platformName} discussion forum. In order to display the discussions sidebar, discussions xBlocks will no longer be visible to learners.',
-    description: 'Alert text for informing users about upgraded version of discussions forum.',
+    defaultMessage: 'This workshop run is using an upgraded version of {platformName} discussion forum. In order to display the discussions sidebar, discussions xBlocks will no longer be visible to learners.',
+    description: '[BW Custom]Alert text for informing users about upgraded version of discussions forum.',
   },
   discussionNotificationLearnMore: {
     id: 'course-authoring.course-outline.page-alerts.discussionNotificationLearnMore',
@@ -28,8 +28,8 @@ const messages = defineMessages({
   },
   deprecationWarningTitle: {
     id: 'course-authoring.course-outline.page-alerts.deprecationWarningTitle',
-    defaultMessage: 'This course uses features that are no longer supported.',
-    description: 'Alert title informing users about deprecated features being used in course that are not supported.',
+    defaultMessage: 'This workshop uses features that are no longer supported.',
+    description: '[BW Custom]Alert title informing users about deprecated features being used in course that are not supported.',
   },
   deprecationWarningBlocksText: {
     id: 'course-authoring.course-outline.page-alerts.deprecationWarningBlocksText',
@@ -38,8 +38,8 @@ const messages = defineMessages({
   },
   deprecationWarningDeprecatedBlockText: {
     id: 'course-authoring.course-outline.page-alerts.deprecationWarningDeprecatedBlockText',
-    defaultMessage: 'To avoid errors, {platformName} strongly recommends that you remove unsupported features from the course advanced settings. To do this, go to the {hyperlink}, locate the "Advanced Module List" setting, and then delete the following modules from the list.',
-    description: 'Alert body text informing users about how to remove deprecated components/modules.',
+    defaultMessage: 'To avoid errors, {platformName} strongly recommends that you remove unsupported features from the workshop advanced settings. To do this, go to the {hyperlink}, locate the "Advanced Module List" setting, and then delete the following modules from the list.',
+    description: '[BW Custom]Alert body text informing users about how to remove deprecated components/modules.',
   },
   advancedSettingLinkText: {
     id: 'course-authoring.course-outline.page-alerts.advancedSettingLinkText',
@@ -53,8 +53,8 @@ const messages = defineMessages({
   },
   proctoringErrorTitle: {
     id: 'course-authoring.course-outline.page-alerts.proctoringErrorTitle',
-    defaultMessage: 'This course has proctored exam settings that are incomplete or invalid.',
-    description: 'Proctoring settings errors alert title.',
+    defaultMessage: 'This workshop has proctored exam settings that are incomplete or invalid.',
+    description: '[BW Custom]Proctoring settings errors alert title.',
   },
   proctoringErrorText: {
     id: 'course-authoring.course-outline.page-alerts.proctoringErrorText',
@@ -78,8 +78,8 @@ const messages = defineMessages({
   },
   newFileAlertDesc: {
     id: 'course-authoring.course-outline.page-alert.paste-alert.new-files.description',
-    defaultMessage: 'The following required {newFilesLen, plural, one {file was} other {files were}} imported to this course: {newFilesStr}',
-    description: 'This description is displayed when new files are successfully imported into the course after pasting an unit',
+    defaultMessage: 'The following required {newFilesLen, plural, one {file was} other {files were}} imported to this workshop: {newFilesStr}',
+    description: '[BW Custom]This description is displayed when new files are successfully imported into the course after pasting an unit',
   },
   newFileAlertAction: {
     id: 'course-authoring.course-outline.page-alert.paste-alert.new-files.action',
@@ -93,8 +93,8 @@ const messages = defineMessages({
   },
   errorFileAlertDesc: {
     id: 'course-authoring.course-outline.page-alert.paste-alert.error-files.description',
-    defaultMessage: 'The following required {errorFilesLen, plural, one {file} other {files}} could not be added to the course: {errorFilesStr}',
-    description: 'This description is displayed when there are errors during the import of files and lists the files that could not be imported.',
+    defaultMessage: 'The following required {errorFilesLen, plural, one {file} other {files}} could not be added to the workshop: {errorFilesStr}',
+    description: '[BW Custom]This description is displayed when there are errors during the import of files and lists the files that could not be imported.',
   },
   conflictingFileAlertTitle: {
     id: 'course-authoring.course-outline.page-alert.paste-alert.conflicting-files.title',
@@ -103,8 +103,8 @@ const messages = defineMessages({
   },
   conflictingFileAlertDesc: {
     id: 'course-authoring.course-outline.page-alert.paste-alert.new-conflicting.description',
-    defaultMessage: 'The following {conflictingFilesLen, plural, one {file} other {files}} already exist in this course but don\'t match the version used by the component you pasted:  {conflictingFilesStr}',
-    description: 'This alert description is displayed when files being imported conflict with existing files in the course and advises the user to update the conflicting files manually.',
+    defaultMessage: 'The following {conflictingFilesLen, plural, one {file} other {files}} already exist in this workshop but don\'t match the version used by the component you pasted:  {conflictingFilesStr}',
+    description: '[BW Custom]This alert description is displayed when files being imported conflict with existing files in the course and advises the user to update the conflicting files manually.',
   },
   serverErrorAlert: {
     id: 'course-authoring.course-outline.page-alert.server-error.title',

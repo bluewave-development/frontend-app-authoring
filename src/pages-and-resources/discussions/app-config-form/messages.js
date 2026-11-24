@@ -131,13 +131,13 @@ const messages = defineMessages({
   },
   divideCourseTopicsByCohortsLabel: {
     id: 'authoring.discussions.builtIn.divideCourseTopicsByCohorts.label',
-    defaultMessage: 'Divide course-wide discussion topics',
-    description: 'Label for a switch that enables dividing course wide topics by cohorts.',
+    defaultMessage: 'Divide workshop-wide discussion topics',
+    description: '[BW Custom]Label for a switch that enables dividing course wide topics by cohorts.',
   },
   divideCourseTopicsByCohortsHelp: {
     id: 'authoring.discussions.builtIn.divideCourseTopicsByCohorts.help',
-    defaultMessage: 'Choose which of your general course-wide discussion topics you would like to divide.',
-    description: 'Help text asking the user to pick course-wide topics that should be divided by cohort.',
+    defaultMessage: 'Choose which of your general workshop-wide discussion topics you would like to divide.',
+    description: '[BW Custom]Help text asking the user to pick course-wide topics that should be divided by cohort.',
   },
   divideGeneralTopic: {
     id: 'authoring.discussions.builtIn.divideGeneralTopic.label',
@@ -178,7 +178,8 @@ const messages = defineMessages({
   },
   groupInContextSubsectionHelp: {
     id: 'authoring.discussions.builtIn.groupInContextSubsection.help',
-    defaultMessage: 'Learners will be able to view any post in the sub-section no matter which unit page they are viewing. While this is not recommended, if your course has short learning sequences or low enrollment grouping may increase engagement.',
+    defaultMessage: 'Learners will be able to view any post in the sub-section no matter which unit page they are viewing. While this is not recommended, if your workshop has short learning sequences or low enrollment grouping may increase engagement.',
+    description: '[BW Custom]',
   },
 
   // Anonymous posting fields
@@ -200,7 +201,8 @@ const messages = defineMessages({
   },
   allowAnonymousPostsPeersHelp: {
     id: 'authoring.discussions.builtIn.allowAnonymousPeers.help',
-    defaultMessage: 'Learners will be able to post anonymously to other peers but all posts will be visible to course staff.',
+    defaultMessage: 'Learners will be able to post anonymously to other peers but all posts will be visible to workshop staff.',
+    description: '[BW Custom]',
   },
 
   // Reported Email Notifications
@@ -229,8 +231,8 @@ const messages = defineMessages({
   },
   discussionTopicsHelp: {
     id: 'authoring.discussions.discussionTopics.help',
-    defaultMessage: 'Discussions can include general topics not contained to the course structure. All courses have a general topic by default.',
-    description: 'Help text for adding new discussion topics that in general discussion topic section.',
+    defaultMessage: 'Discussions can include general topics not contained to the workshop structure. All workshops have a general topic by default.',
+    description: '[BW Custom]Help text for adding new discussion topics that in general discussion topic section.',
   },
   discussionTopicRequired: {
     id: 'authoring.discussions.discussionTopic.required',
@@ -259,8 +261,8 @@ const messages = defineMessages({
   },
   discussionTopicDeletionHelp: {
     id: 'authoring.discussions.discussionTopicDeletion.help',
-    defaultMessage: 'edX recommends that you do not delete discussion topics once your course is running.',
-    description: 'Help text for delete a discussion topic from discussion topic section.',
+    defaultMessage: 'edX recommends that you do not delete discussion topics once your workshop is running.',
+    description: '[BW Custom]Help text for delete a discussion topic from discussion topic section.',
   },
   discussionTopicDeletionLabel: {
     id: 'authoring.discussions.discussionTopicDeletion.label',
@@ -274,8 +276,8 @@ const messages = defineMessages({
   },
   generalTopicHelp: {
     id: 'authoring.discussions.generalTopicHelp.help',
-    defaultMessage: 'This is the default discussion topic for your course.',
-    description: 'Help text for general discussion topic collapsible card.',
+    defaultMessage: 'This is the default discussion topic for your workshop.',
+    description: '[BW Custom]Help text for general discussion topic collapsible card.',
   },
   configureAdditionalTopic: {
     id: 'authoring.discussions.builtIn.configureAdditionalTopic.label',

@@ -31,15 +31,18 @@ const messages = defineMessages({
   },
   stepperSuccessDescription: {
     id: 'course-authoring.export.stepper.description.success',
-    defaultMessage: 'Your exported course can now be downloaded',
+    defaultMessage: 'Your exported workshop can now be downloaded',
+    description: '[BW Custom]',
   },
   downloadCourseButtonTitle: {
     id: 'course-authoring.export.stepper.download.button.title',
-    defaultMessage: 'Download exported course',
+    defaultMessage: 'Download exported workshop',
+    description: '[BW Custom]',
   },
   stepperHeaderTitle: {
     id: 'course-authoring.export.stepper.header.title',
-    defaultMessage: 'Course export status',
+    defaultMessage: 'Workshop export status',
+    description: '[BW Custom]',
   },
 });
 

@@ -13,7 +13,8 @@ const messages = defineMessages({
     id: 'course-authoring.custom-pages.note',
     defaultMessage: `Note: Pages are publicly visible. If users know the URL
       of a page, they can view the page even if they are not registered for
-      or logged in to your course.`,
+      or logged in to your workshop.`,
+    description: `[BW Custom]`,
   },
   addPageHeaderLabel: {
     id: 'course-authoring.custom-pages.header.addPage.label',
@@ -29,8 +30,9 @@ const messages = defineMessages({
   },
   pageExplanationBody: {
     id: 'course-authoring.custom-pages.pageExplanation.body',
-    defaultMessage: `Pages are listed horizontally at the top of your course. Default pages (Home, Course, Discussion, Wiki, and Progress)
+    defaultMessage: `Pages are listed horizontally at the top of your workshop. Default pages (Home, Workshop, Discussion, Wiki, and Progress)
       are followed by textbooks and custom pages that you create.`,
+    description: `[BW Custom]`,
   },
   customPagesExplanationHeader: {
     id: 'course-authoring.custom-pages.customPagesExplanation.header',
@@ -38,16 +40,19 @@ const messages = defineMessages({
   },
   customPagesExplanationBody: {
     id: 'course-authoring.custom-pages.customPagesExplanation.body',
-    defaultMessage: `You can create and edit custom pages to probide students with additional course content. For example, you can create
-      pages for the grading policy, course slide, and a course calendar.`,
+    defaultMessage: `You can create and edit custom pages to probide students with additional workshop content. For example, you can create
+      pages for the grading policy, workshop slide, and a workshop calendar.`,
+    description: `[BW Custom]`,
   },
   studentViewExplanationHeader: {
     id: 'course-authoring.custom-pages.studentViewExplanation.header',
-    defaultMessage: 'How do pages look to students in my course?',
+    defaultMessage: 'How do pages look to students in my workshop?',
+    description: '[BW Custom]',
   },
   studentViewExplanationBody: {
     id: 'course-authoring.custom-pages.studentViewExplanation.body',
-    defaultMessage: 'Students see the default and custom pages at the top of your course and use the links to navigate.',
+    defaultMessage: 'Students see the default and custom pages at the top of your workshop and use the links to navigate.',
+    description: '[BW Custom]',
   },
   studentViewExampleButton: {
     id: 'course-authoring.custom-pages.studentViewExampleButton.label',
@@ -55,11 +60,13 @@ const messages = defineMessages({
   },
   studentViewModalTitle: {
     id: 'course-authoring.custom-pages.studentViewModal.title',
-    defaultMessage: 'Pages in Your Course',
+    defaultMessage: 'Pages in Your Workshop',
+    description: '[BW Custom]',
   },
   studentViewModalBody: {
     id: 'course-authoring.custom-pages.studentViewModal.Body',
-    defaultMessage: "Pages appear in your course's top navigation bar. The default pages (Home, Course, Discussion, Wiki, and Progress) are followed by textbooks and custom pages.",
+    defaultMessage: "Pages appear in your workshop's top navigation bar. The default pages (Home, Workshop, Discussion, Wiki, and Progress) are followed by textbooks and custom pages.",
+    description: "[BW Custom]",
   },
   newPageTitle: {
     id: 'course-authoring.custom-pages.page.newPage.title',

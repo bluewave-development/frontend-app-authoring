@@ -18,13 +18,13 @@ const messages = defineMessages({
   },
   homeTabDescription: {
     id: 'course-authoring.course-libraries.tab.home.description',
-    defaultMessage: 'Your course contains content from these libraries.',
-    description: 'Description text for home tab',
+    defaultMessage: 'Your workshop contains content from these libraries.',
+    description: '[BW Custom]Description text for home tab',
   },
   homeTabDescriptionEmpty: {
     id: 'course-authoring.course-libraries.tab.home.description-no-links',
-    defaultMessage: 'This course does not use any content from libraries.',
-    description: 'Description text for home tab',
+    defaultMessage: 'This workshop does not use any content from libraries.',
+    description: '[BW Custom]Description text for home tab',
   },
   reviewTabTitle: {
     id: 'course-authoring.course-libraries.tab.review.title',
@@ -118,8 +118,8 @@ const messages = defineMessages({
   },
   viewSectionInCourseLabel: {
     id: 'course-authoring.course-libraries.review-tab.libcard.view-section.label',
-    defaultMessage: 'View Section in Course',
-    description: 'Label of the button to see the section in the course',
+    defaultMessage: 'View Section in Workshop',
+    description: '[BW Custom]Label of the button to see the section in the course',
   },
 });
 

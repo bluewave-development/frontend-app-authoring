@@ -7,7 +7,8 @@ const messages = defineMessages({
   },
   basicDescription: {
     id: 'course-authoring.schedule.basic.description',
-    defaultMessage: 'The nuts and bolts of this course',
+    defaultMessage: 'The nuts and bolts of this workshop',
+    description: '[BW Custom]',
   },
   basicEmailIcon: {
     id: 'course-authoring.schedule.basic.email-icon',
@@ -19,19 +20,23 @@ const messages = defineMessages({
   },
   courseNumber: {
     id: 'course-authoring.schedule.basic.course-number',
-    defaultMessage: 'Course number',
+    defaultMessage: 'Workshop number',
+    description: '[BW Custom]',
   },
   courseRun: {
     id: 'course-authoring.schedule.basic.course-run',
-    defaultMessage: 'Course run',
+    defaultMessage: 'Workshop run',
+    description: '[BW Custom]',
   },
   basicBannerTitle: {
     id: 'course-authoring.schedule.basic.banner.title',
-    defaultMessage: 'Promoting your course with edX',
+    defaultMessage: 'Promoting your workshop with edX',
+    description: '[BW Custom]',
   },
   basicBannerText: {
     id: 'course-authoring.schedule.basic.banner.text',
-    defaultMessage: 'Your course summary page will not be viewable until your course has been announced. To provide content for the page and preview it, follow the instructions provided by your Program Manager. Please note that changes here may take up to a business day to appear on your course summary page.',
+    defaultMessage: 'Your workshop summary page will not be viewable until your workshop has been announced. To provide content for the page and preview it, follow the instructions provided by your Program Manager. Please note that changes here may take up to a business day to appear on your workshop summary page.',
+    description: '[BW Custom]',
   },
   basicPromotionButton: {
     id: 'course-authoring.schedule.basic.promotion.button',

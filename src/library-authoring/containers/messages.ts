@@ -68,8 +68,8 @@ const messages = defineMessages({
   },
   containerSettingsMsg: {
     id: 'course-authoring.library-authoring.container.settings.alert.message',
-    defaultMessage: 'Section settings cannot be configured within Libraries and must be set within a course. In a future release, Libraries may support configuring some settings.',
-    description: 'Temporary message for settings tab being',
+    defaultMessage: 'Section settings cannot be configured within Libraries and must be set within a workshop. In a future release, Libraries may support configuring some settings.',
+    description: '[BW Custom]Temporary message for settings tab being',
   },
   menuOpen: {
     id: 'course-authoring.library-authoring.menu.open',
@@ -113,8 +113,8 @@ const messages = defineMessages({
   },
   deleteSectionCourseMessage: {
     id: 'course-authoring.library-authoring.section.delete-parent-message',
-    defaultMessage: 'This section is used {courseCount, plural, one {{courseCountText} time} other {{courseCountText} times}} in courses, and will stop receiving updates there.',
-    description: 'Course usage details shown before deleting a section',
+    defaultMessage: 'This section is used {courseCount, plural, one {{courseCountText} time} other {{courseCountText} times}} in workshops, and will stop receiving updates there.',
+    description: '[BW Custom]Course usage details shown before deleting a section',
   },
   deleteSubsectionParentMessage: {
     id: 'course-authoring.library-authoring.subsection.delete-parent-message',
@@ -133,8 +133,8 @@ const messages = defineMessages({
   },
   deleteSubsectionCourseMessage: {
     id: 'course-authoring.library-authoring.subsection.delete-course-message',
-    defaultMessage: 'This subsection is used {courseCount, plural, one {{courseCountText} time} other {{courseCountText} times}} in courses, and will stop receiving updates there.',
-    description: 'Course usage details shown before deleting a subsection',
+    defaultMessage: 'This subsection is used {courseCount, plural, one {{courseCountText} time} other {{courseCountText} times}} in workshops, and will stop receiving updates there.',
+    description: '[BW Custom]Course usage details shown before deleting a subsection',
   },
   deleteUnitParentMessage: {
     id: 'course-authoring.library-authoring.unit.delete-parent-message',
@@ -153,8 +153,8 @@ const messages = defineMessages({
   },
   deleteUnitCourseMessage: {
     id: 'course-authoring.library-authoring.unit.delete-course-usage-message',
-    defaultMessage: 'This unit is used {courseCount, plural, one {{courseCountText} time} other {{courseCountText} times}} in courses, and will stop receiving updates there.',
-    description: 'Course usage details shown before deleting a unit',
+    defaultMessage: 'This unit is used {courseCount, plural, one {{courseCountText} time} other {{courseCountText} times}} in workshops, and will stop receiving updates there.',
+    description: '[BW Custom]Course usage details shown before deleting a unit',
   },
   deleteContainerConfirm: {
     id: 'course-authoring.library-authoring.container.delete-confirmation-text',

@@ -41,11 +41,13 @@ const messages = defineMessages({
   },
   staffOnlyConfigInfo: {
     id: 'authoring.discussions.stuffOnlyConfigInfo',
-    defaultMessage: 'To enable {providerName} for your course, please contact their support team at {supportEmail} to learn more about pricing and usage.',
+    defaultMessage: 'To enable {providerName} for your workshop, please contact their support team at {supportEmail} to learn more about pricing and usage.',
+    description: '[BW Custom]',
   },
   staffOnlyConfigGuide: {
     id: 'authoring.discussions.stuffOnlyConfigGuide',
-    defaultMessage: 'To fully configure {providerName} will also require sharing usernames and emails for learners and course team. Please contact your edX project coordinator to enable PII sharing for this course.',
+    defaultMessage: 'To fully configure {providerName} will also require sharing usernames and emails for learners and workshop team. Please contact your edX project coordinator to enable PII sharing for this workshop.',
+    description: '[BW Custom]',
   },
   piiSharing: {
     id: 'authoring.discussions.piiSharing',

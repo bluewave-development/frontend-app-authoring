@@ -68,8 +68,8 @@ const messages = defineMessages({
   },
   deleteComponentConfirmCourse: {
     id: 'course-authoring.library-authoring.component.delete-confirmation-msg-1',
-    defaultMessage: 'This component is used {courseCount, plural, one {{courseCountText} time} other {{courseCountText} times}} in courses, and will stop receiving updates there.',
-    description: 'First part of confirmation message to display before deleting a component',
+    defaultMessage: 'This component is used {courseCount, plural, one {{courseCountText} time} other {{courseCountText} times}} in workshops, and will stop receiving updates there.',
+    description: '[BW Custom]First part of confirmation message to display before deleting a component',
   },
   deleteComponentConfirmUnits: {
     id: 'course-authoring.library-authoring.component.delete-confirmation-text.units',
@@ -178,8 +178,8 @@ const messages = defineMessages({
   },
   publishConfirmationDownstreamsAlert: {
     id: 'course-authoring.library-authoring.component.publish-confirmation.downsteams-alert',
-    defaultMessage: 'This component can be synced in courses after publish.',
-    description: 'Alert text of the modal to confirm publish a component in a library.',
+    defaultMessage: 'This component can be synced in workshops after publish.',
+    description: '[BW Custom]Alert text of the modal to confirm publish a component in a library.',
   },
   removeComponentFromUnitMenu: {
     id: 'course-authoring.library-authoring.unit.component.remove.button',

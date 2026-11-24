@@ -3,7 +3,8 @@ import { defineMessages } from '@edx/frontend-platform/i18n';
 const messages = defineMessages({
   formTitle: {
     id: 'course-authoring.course-team.form.title',
-    defaultMessage: 'Add a user to your course\'s team',
+    defaultMessage: 'Add a user to your workshop\'s team',
+    description: '[BW Custom]',
   },
   formLabel: {
     id: 'course-authoring.course-team.form.label',

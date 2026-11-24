@@ -7,7 +7,8 @@ const messages = defineMessages({
   },
   headingTitleTabText: {
     id: 'course-authoring.certificates.heading.title.tab.text',
-    defaultMessage: 'Course certificates',
+    defaultMessage: 'Workshop certificates',
+    description: '[BW Custom]',
   },
   headingSubtitle: {
     id: 'course-authoring.certificates.heading.subtitle',
@@ -27,7 +28,8 @@ const messages = defineMessages({
   },
   noCertificatesText: {
     id: 'course-authoring.certificates.nocertificate.text',
-    defaultMessage: 'You haven\'t added any certificates to this course yet.',
+    defaultMessage: 'You haven\'t added any certificates to this workshop yet.',
+    description: '[BW Custom]',
   },
   setupCertificateBtn: {
     id: 'course-authoring.certificates.setup.certificate.button',
@@ -35,7 +37,8 @@ const messages = defineMessages({
   },
   withoutModesText: {
     id: 'course-authoring.certificates.without.modes.text',
-    defaultMessage: 'This course does not use a mode that offers certificates.',
+    defaultMessage: 'This workshop does not use a mode that offers certificates.',
+    description: '[BW Custom]',
   },
   cardCreate: {
     id: 'course-authoring.certificates.create',

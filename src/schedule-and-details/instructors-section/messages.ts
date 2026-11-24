@@ -7,7 +7,8 @@ const messages = defineMessages({
   },
   instructorsDescription: {
     id: 'course-authoring.schedule-section.instructors.description',
-    defaultMessage: 'Add details about the instructors for this course',
+    defaultMessage: 'Add details about the instructors for this workshop',
+    description: '[BW Custom]',
   },
   instructorAdd: {
     id: 'course-authoring.schedule-section.instructors.add-instructor',

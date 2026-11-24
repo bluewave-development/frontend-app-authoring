@@ -3,7 +3,8 @@ import { defineMessages } from '@edx/frontend-platform/i18n';
 const messages = defineMessages({
   section_1_title: {
     id: 'course-authoring.course-outline.sidebar.section-1.title',
-    defaultMessage: 'Creating your course organization',
+    defaultMessage: 'Creating your workshop organization',
+    description: '[BW Custom]',
   },
   section_1_descriptions_1: {
     id: 'course-authoring.course-outline.sidebar.section-1.descriptions-1',
@@ -11,11 +12,13 @@ const messages = defineMessages({
   },
   section_1_descriptions_2: {
     id: 'course-authoring.course-outline.sidebar.section-1.descriptions-2',
-    defaultMessage: 'Create a section, then add subsections and units. Open a unit to add course components.',
+    defaultMessage: 'Create a section, then add subsections and units. Open a unit to add workshop components.',
+    description: '[BW Custom]',
   },
   section_2_title: {
     id: 'course-authoring.course-outline.sidebar.section-2.title',
-    defaultMessage: 'Reorganizing your course',
+    defaultMessage: 'Reorganizing your workshop',
+    description: '[BW Custom]',
   },
   section_2_descriptions_1: {
     id: 'course-authoring.course-outline.sidebar.section-2.descriptions-1',
@@ -23,7 +26,8 @@ const messages = defineMessages({
   },
   section_2_link: {
     id: 'course-authoring.course-outline.sidebar.section-2.link',
-    defaultMessage: 'Learn more about the course outline',
+    defaultMessage: 'Learn more about the workshop outline',
+    description: '[BW Custom]',
   },
   section_3_title: {
     id: 'course-authoring.course-outline.sidebar.section-3.title',

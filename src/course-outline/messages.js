@@ -3,7 +3,8 @@ import { defineMessages } from '@edx/frontend-platform/i18n';
 const messages = defineMessages({
   headingTitle: {
     id: 'course-authoring.course-outline.headingTitle',
-    defaultMessage: 'Course outline',
+    defaultMessage: 'Workshop outline',
+    description: '[BW Custom]',
   },
   headingSubtitle: {
     id: 'course-authoring.course-outline.subTitle',
@@ -11,11 +12,13 @@ const messages = defineMessages({
   },
   alertSuccessTitle: {
     id: 'course-authoring.course-outline.reindex.alert.success.title',
-    defaultMessage: 'Course index',
+    defaultMessage: 'Workshop index',
+    description: '[BW Custom]',
   },
   alertSuccessDescription: {
     id: 'course-authoring.course-outline.reindex.alert.success.description',
-    defaultMessage: 'Course has been successfully reindexed.',
+    defaultMessage: 'Workshop has been successfully reindexed.',
+    description: '[BW Custom]',
   },
   alertSuccessAriaLabelledby: {
     id: 'course-authoring.course-outline.reindex.alert.success.aria.labelledby',
@@ -37,13 +40,13 @@ const messages = defineMessages({
   },
   exportTagsCreatingToastMessage: {
     id: 'course-authoring.course-outline.export-tags.toast.creating.message',
-    defaultMessage: 'Please wait. Creating export file for course tags...',
-    description: 'In progress message in toast when exporting tags of a course',
+    defaultMessage: 'Please wait. Creating export file for workshop tags...',
+    description: '[BW Custom]In progress message in toast when exporting tags of a course',
   },
   exportTagsSuccessToastMessage: {
     id: 'course-authoring.course-outline.export-tags.toast.success.message',
-    defaultMessage: 'Course tags exported successfully',
-    description: 'Success message in toast when exporting tags of a course',
+    defaultMessage: 'Workshop tags exported successfully',
+    description: '[BW Custom]Success message in toast when exporting tags of a course',
   },
   exportTagsErrorToastMessage: {
     id: 'course-authoring.course-outline.export-tags.toast.error.message',

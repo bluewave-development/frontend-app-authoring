@@ -74,10 +74,10 @@ const messages = defineMessages({
   allowVideoSharingTooltipMessage: {
     id: 'authoring.videoeditor.videoSource.allowVideoSharingTooltipMessage',
     defaultMessage: `Allow learners to share this video publicly on social media.
-    The video will be viewable by anyone, they will not need to enroll in the course
-    or even have an edX account. Links to the course about page and to enroll in the 
-    course will appear alongside the video.`,
-    description: 'Message for allow shareable video checkbox',
+    The video will be viewable by anyone, they will not need to enroll in the workshop
+    or even have an edX account. Links to the workshop about page and to enroll in the 
+    workshop will appear alongside the video.`,
+    description: '[BW Custom]Message for allow shareable video checkbox',
   },
   addButtonLabel: {
     id: 'authoring.videoeditor.videoSource.fallbackVideo.addButtonLabel',

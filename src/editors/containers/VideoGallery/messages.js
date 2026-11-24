@@ -13,8 +13,8 @@ const messages = {
   },
   titleLabel: {
     id: 'authoring.selectvideomodal.title.label',
-    defaultMessage: 'Add video to your course',
-    description: 'Title for the select video modal',
+    defaultMessage: 'Add video to your workshop',
+    description: '[BW Custom]Title for the select video modal',
   },
   uploadButtonLabel: {
     id: 'authoring.selectvideomodal.upload.label',
@@ -93,8 +93,8 @@ const messages = {
   // Hide switch
   hideSelectedCourseVideosSwitchLabel: {
     id: 'authoring.selectvideomodal.switch.hideselectedcoursevideos.label',
-    defaultMessage: 'Hide selected course videos',
-    description: 'Switch label for hide selected course videos',
+    defaultMessage: 'Hide selected workshop videos',
+    description: '[BW Custom]Switch label for hide selected course videos',
   },
 
   // Errors
@@ -118,8 +118,8 @@ const messages = {
   },
   fetchVideosError: {
     id: 'authoring.selectvideomodal.error.fetchVideosError',
-    defaultMessage: 'Failed to obtain course videos. Please try again.',
-    description: 'Message presented to user when videos are not found',
+    defaultMessage: 'Failed to obtain workshop videos. Please try again.',
+    description: '[BW Custom]Message presented to user when videos are not found',
   },
 };
 

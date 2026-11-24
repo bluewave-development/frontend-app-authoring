@@ -28,8 +28,9 @@ const messages = defineMessages({
   },
   allowPublicReadHelperText: {
     id: 'course-authoring.library-authoring.library-team.allow-public-read-helper',
-    defaultMessage: 'Allows anyone with Studio access to view this library and use its content in their courses.',
+    defaultMessage: 'Allows anyone with Studio access to view this library and use its content in their workshops.',
     descriptior: 'Helper text for the Library Team modal "Allow public read" on/off switch',
+    description: '[BW Custom]',
   },
   addMemberFormTitle: {
     id: 'course-authoring.library-authoring.add-member-form.title',

@@ -118,8 +118,8 @@ const messages = defineMessages({
   },
   courseOutline: {
     id: 'course-authoring.group-configurations.experiment-card.course-outline',
-    defaultMessage: 'Course outline',
-    description: 'Label for the course outline section within an experiment card.',
+    defaultMessage: 'Workshop outline',
+    description: '[BW Custom]Label for the course outline section within an experiment card.',
   },
   actionEdit: {
     id: 'course-authoring.group-configurations.experiment-card.action.edit',

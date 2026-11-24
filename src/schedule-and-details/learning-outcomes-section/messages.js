@@ -7,7 +7,8 @@ const messages = defineMessages({
   },
   outcomesDescription: {
     id: 'course-authoring.schedule.learning-outcomes-section.description',
-    defaultMessage: 'Add the learning outcomes for this course',
+    defaultMessage: 'Add the learning outcomes for this workshop',
+    description: '[BW Custom]',
   },
   outcomesDelete: {
     id: 'course-authoring.schedule.learning-outcomes-section.delete',

@@ -26,8 +26,8 @@ const messages = defineMessages({
   },
   hasErrorsDescription: {
     id: 'course-authoring.course-unit.paste-notification.has-errors.description',
-    defaultMessage: 'The following required files could not be added to the course:',
-    description: 'Description for the notification indicating which required files '
+    defaultMessage: 'The following required files could not be added to the workshop:',
+    description: '[BW Custom]Description for the notification indicating which required files '
       + 'couldn\'t be added to the course due to errors.',
   },
   hasNewFilesTitle: {
@@ -38,8 +38,8 @@ const messages = defineMessages({
   },
   hasNewFilesDescription: {
     id: 'course-authoring.course-unit.paste-notification.has-new-files.description',
-    defaultMessage: 'The following required files were imported to this course:',
-    description: 'Description for the notification indicating which required files '
+    defaultMessage: 'The following required files were imported to this workshop:',
+    description: '[BW Custom]Description for the notification indicating which required files '
       + 'were imported to the course.',
   },
   hasNewFilesButtonText: {

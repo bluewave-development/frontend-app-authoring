@@ -15,31 +15,38 @@ const messages = defineMessages({
   },
   sidebarHeader2: {
     id: 'course-authoring.studio-home.sidebar.about.header-2',
-    defaultMessage: 'Can I create courses in {studioName}?',
+    defaultMessage: 'Can I create workshops in {studioName}?',
+    description: '[BW Custom]',
   },
   sidebarDescription2: {
     id: 'course-authoring.studio-home.sidebar.about.description-2',
-    defaultMessage: 'In order to create courses in {studioName}, you must {mailTo}',
+    defaultMessage: 'In order to create workshops in {studioName}, you must {mailTo}',
+    description: '[BW Custom]',
   },
   sidebarDescription2MailTo: {
     id: 'course-authoring.studio-home.sidebar.about.description-2.mail-to',
-    defaultMessage: 'contact {platformName} staff to help you create a course.',
+    defaultMessage: 'contact {platformName} staff to help you create a workshop.',
+    description: '[BW Custom]',
   },
   sidebarHeader3: {
     id: 'course-authoring.studio-home.sidebar.about.header-3',
-    defaultMessage: 'Can I create courses in {studioName}?',
+    defaultMessage: 'Can I create workshops in {studioName}?',
+    description: '[BW Custom]',
   },
   sidebarDescription3: {
     id: 'course-authoring.studio-home.sidebar.about.description-3',
-    defaultMessage: 'In order to create courses in {studioName}, you must have course creator privileges to create your own course.',
+    defaultMessage: 'In order to create workshops in {studioName}, you must have workshop creator privileges to create your own workshop.',
+    description: '[BW Custom]',
   },
   sidebarHeader4: {
     id: 'course-authoring.studio-home.sidebar.about.header-4',
-    defaultMessage: 'Can I create courses in {studioName}?',
+    defaultMessage: 'Can I create workshops in {studioName}?',
+    description: '[BW Custom]',
   },
   sidebarDescription4: {
     id: 'course-authoring.studio-home.sidebar.about.description-4',
-    defaultMessage: 'Your request to author courses in {studioName} has been denied. Please {mailTo}.',
+    defaultMessage: 'Your request to author workshops in {studioName} has been denied. Please {mailTo}.',
+    description: '[BW Custom]',
   },
   sidebarDescription4MailTo: {
     id: 'course-authoring.studio-home.sidebar.about.description-4.mail-to',

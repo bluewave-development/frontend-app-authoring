@@ -63,7 +63,8 @@ const messages = defineMessages({
   },
   creditEligibilitySectionDescription: {
     id: 'course-authoring.grading-settings.credit-eligibility.description',
-    defaultMessage: 'Settings for course credit eligibility',
+    defaultMessage: 'Settings for workshop credit eligibility',
+    description: '[BW Custom]',
   },
   gradingRulesPoliciesSectionTitle: {
     id: 'course-authoring.grading-settings.grading-rules-policies.title',

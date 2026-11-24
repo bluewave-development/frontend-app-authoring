@@ -3,7 +3,8 @@ import { defineMessages } from '@edx/frontend-platform/i18n';
 const messages = defineMessages({
   introducingTitle: {
     id: 'course-authoring.schedule-section.introducing.title',
-    defaultMessage: 'Introducing your course',
+    defaultMessage: 'Introducing your workshop',
+    description: '[BW Custom]',
   },
   introducingDescription: {
     id: 'course-authoring.schedule-section.introducing.description',
@@ -11,19 +12,23 @@ const messages = defineMessages({
   },
   courseShortDescriptionLabel: {
     id: 'course-authoring.schedule-section.introducing.course-short-description.label',
-    defaultMessage: 'Course short description',
+    defaultMessage: 'Workshop short description',
+    description: '[BW Custom]',
   },
   courseShortDescriptionAriaLabel: {
     id: 'course-authoring.schedule-section.introducing.course-short-description.aria-label',
-    defaultMessage: 'Show course short description',
+    defaultMessage: 'Show workshop short description',
+    description: '[BW Custom]',
   },
   courseShortDescriptionHelpText: {
     id: 'course-authoring.schedule-section.introducing.course-short-description.help-text',
-    defaultMessage: 'Appears on the course catalog page when students roll over the course name. Limit to ~150 characters',
+    defaultMessage: 'Appears on the workshop catalog page when students roll over the workshop name. Limit to ~150 characters',
+    description: '[BW Custom]',
   },
   courseOverviewLabel: {
     id: 'course-authoring.schedule-section.introducing.course-overview.label',
-    defaultMessage: 'Course overview',
+    defaultMessage: 'Workshop overview',
+    description: '[BW Custom]',
   },
   courseOverviewHelpText: {
     id: 'course-authoring.schedule-section.introducing.course-overview.help-text',
@@ -31,11 +36,13 @@ const messages = defineMessages({
   },
   courseAboutHyperlink: {
     id: 'course-authoring.schedule-section.introducing.course-about.hyperlink',
-    defaultMessage: 'your course summary page',
+    defaultMessage: 'your workshop summary page',
+    description: '[BW Custom]',
   },
   courseAboutSidebarLabel: {
     id: 'course-authoring.schedule-section.introducing.course-about-sidebar.label',
-    defaultMessage: 'Course about sidebar HTML',
+    defaultMessage: 'Workshop about sidebar HTML',
+    description: '[BW Custom]',
   },
   courseAboutSidebarHelpText: {
     id: 'course-authoring.schedule-section.introducing.course-about-sidebar.help-text',
@@ -43,15 +50,18 @@ const messages = defineMessages({
   },
   courseCardImageLabel: {
     id: 'course-authoring.schedule-section.introducing.course-card-image.label',
-    defaultMessage: 'Course card image',
+    defaultMessage: 'Workshop card image',
+    description: '[BW Custom]',
   },
   courseCardImageIdentifierText: {
     id: 'course-authoring.schedule-section.introducing.course-card-image.identifier-text',
-    defaultMessage: 'course image',
+    defaultMessage: 'workshop image',
+    description: '[BW Custom]',
   },
   courseBannerImageLabel: {
     id: 'course-authoring.schedule-section.introducing.course-banner-image.label',
-    defaultMessage: 'Course banner image',
+    defaultMessage: 'Workshop banner image',
+    description: '[BW Custom]',
   },
   courseBannerImageInsertText: {
     id: 'course-authoring.schedule-section.introducing.course-banner-image.insert-banner',
@@ -59,7 +69,8 @@ const messages = defineMessages({
   },
   courseVideoThumbnailLabel: {
     id: 'course-authoring.schedule-section.introducing.video-thumbnail-image.label',
-    defaultMessage: 'Course video thumbnail image',
+    defaultMessage: 'Workshop video thumbnail image',
+    description: '[BW Custom]',
   },
   courseVideoThumbnailInsertText: {
     id: 'course-authoring.schedule-section.introducing.video-thumbnail-image.insert-card',

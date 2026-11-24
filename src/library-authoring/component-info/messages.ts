@@ -113,8 +113,8 @@ const messages = defineMessages({
   },
   detailsTabUsageEmpty: {
     id: 'course-authoring.library-authoring.component.details-tab.usage-empty',
-    defaultMessage: 'This component is not used in any course.',
-    description: 'Message to display in usage section when component is not used in any course',
+    defaultMessage: 'This component is not used in any workshop.',
+    description: '[BW Custom]Message to display in usage section when component is not used in any course',
   },
   detailsTabHistoryTitle: {
     id: 'course-authoring.library-authoring.component.details-tab.history-title',
@@ -133,8 +133,8 @@ const messages = defineMessages({
   },
   componentPickerSingleSelect: {
     id: 'course-authoring.library-authoring.component-picker.single-select',
-    defaultMessage: 'Add to Course', // TODO: Change this message to a generic one?
-    description: 'Button to add component to course',
+    defaultMessage: 'Add to Workshop', // TODO: Change this message to a generic one?
+    description: '[BW Custom]Button to add component to course',
   },
   componentPickerMultipleSelect: {
     id: 'course-authoring.library-authoring.component-picker.multiple-select',

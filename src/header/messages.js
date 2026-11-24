@@ -28,8 +28,8 @@ const messages = defineMessages({
   },
   'header.links.updates': {
     id: 'header.links.updates',
-    defaultMessage: 'Course Updates',
-    description: 'Link to Studio Course Updates page',
+    defaultMessage: 'Workshop Updates',
+    description: '[BW Custom]Link to Studio Course Updates page',
   },
   'header.links.pages': {
     id: 'header.links.pages',
@@ -63,8 +63,8 @@ const messages = defineMessages({
   },
   'header.links.courseTeam': {
     id: 'header.links.courseTeam',
-    defaultMessage: 'Course Team',
-    description: 'Link to Studio Course Team page',
+    defaultMessage: 'Workshop Team',
+    description: '[BW Custom]Link to Studio Course Team page',
   },
   'header.links.groupConfigurations': {
     id: 'header.links.groupConfigurations',
@@ -98,8 +98,8 @@ const messages = defineMessages({
   },
   'header.links.exportCourse': {
     id: 'header.links.exportCourse',
-    defaultMessage: 'Export Course',
-    description: 'Link to Studio Export page',
+    defaultMessage: 'Export Workshop',
+    description: '[BW Custom]Link to Studio Export page',
   },
   'header.links.exportLibrary': {
     id: 'header.links.exportLibrary',
@@ -108,8 +108,8 @@ const messages = defineMessages({
   },
   'header.links.optimizer': {
     id: 'header.links.optimizer',
-    defaultMessage: 'Course Optimizer',
-    description: 'Fix broken links and other issues in your course',
+    defaultMessage: 'Workshop Optimizer',
+    description: '[BW Custom]Fix broken links and other issues in your course',
   },
   'header.links.exportTags': {
     id: 'header.links.exportTags',
@@ -163,8 +163,8 @@ const messages = defineMessages({
   },
   'header.label.courseOutline': {
     id: 'header.label.courseOutline',
-    defaultMessage: 'Back to course outline in Studio',
-    description: 'The aria label for the link back to the Studio Course Outline',
+    defaultMessage: 'Back to workshop outline in Studio',
+    description: '[BW Custom]The aria label for the link back to the Studio Course Outline',
   },
 });
 

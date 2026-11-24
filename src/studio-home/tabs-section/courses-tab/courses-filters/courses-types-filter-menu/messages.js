@@ -3,7 +3,8 @@ import { defineMessages } from '@edx/frontend-platform/i18n';
 const messages = defineMessages({
   coursesTypesFilterMenuAllCurses: {
     id: 'course-authoring.studio-home.courses.tab.types-filter-menu.all-courses',
-    defaultMessage: 'All courses',
+    defaultMessage: 'All workshops',
+    description: '[BW Custom]',
   },
   coursesTypesFilterMenuActiveCurses: {
     id: 'course-authoring.studio-home.courses.tab.types-filter-menu.active-courses',

@@ -63,7 +63,8 @@ const messages = defineMessages({
   },
   unitLocationDescription: {
     id: 'course-authoring.course-unit.unit-location.description',
-    defaultMessage: 'To create a link to this unit from an HTML component in this course, enter /jump_to_id/{id} as the URL value',
+    defaultMessage: 'To create a link to this unit from an HTML component in this workshop, enter /jump_to_id/{id} as the URL value',
+    description: '[BW Custom]',
   },
   visibilityCheckboxTitle: {
     id: 'course-authoring.course-unit.visibility.checkbox.title',

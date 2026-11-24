@@ -3,7 +3,8 @@ import { defineMessages } from '@edx/frontend-platform/i18n';
 const messages = defineMessages({
   heading: {
     id: 'authoring.discussions.heading',
-    defaultMessage: 'Select a discussion tool for this course',
+    defaultMessage: 'Select a discussion tool for this workshop',
+    description: '[BW Custom]',
   },
   supportedFeatures: {
     id: 'authoring.discussions.supportedFeatures',
@@ -21,8 +22,8 @@ const messages = defineMessages({
   },
   noApps: {
     id: 'authoring.discussions.noApps',
-    defaultMessage: 'There are no discussions providers available for your course.',
-    description: 'A message shown when there are no discussions providers available to be displayed.',
+    defaultMessage: 'There are no discussions providers available for your workshop.',
+    description: '[BW Custom]A message shown when there are no discussions providers available to be displayed.',
   },
   nextButton: {
     id: 'authoring.discussions.nextButton',
@@ -53,8 +54,8 @@ const messages = defineMessages({
   },
   'appDescription-legacy': {
     id: 'authoring.discussions.appList.appDescription-legacy',
-    defaultMessage: 'Start conversations with other learners, ask questions, and interact with other learners in the course.',
-    description: 'A description of the Legacy edX Discussions app.',
+    defaultMessage: 'Start conversations with other learners, ask questions, and interact with other learners in the workshop.',
+    description: '[BW Custom]A description of the Legacy edX Discussions app.',
   },
   // New provider
   'appName-openedx': {
@@ -64,8 +65,8 @@ const messages = defineMessages({
   },
   'appDescription-openedx': {
     id: 'authoring.discussions.appList.appDescription-openedx',
-    defaultMessage: 'Enable participation in discussion topics alongside course content.',
-    description: 'A description of the new edX Discussions app.',
+    defaultMessage: 'Enable participation in discussion topics alongside workshop content.',
+    description: '[BW Custom]A description of the new edX Discussions app.',
   },
   // Piazza
   'appName-piazza': {
@@ -80,8 +81,8 @@ const messages = defineMessages({
   },
   'appDescription-yellowdig': {
     id: 'authoring.discussions.appList.appDescription-yellowdig',
-    defaultMessage: 'Yellowdig offers educators a gameful learning digital solution to improve student engagement by building learning communities for any course modality.',
-    description: 'A description of the Yellowdig app.',
+    defaultMessage: 'Yellowdig offers educators a gameful learning digital solution to improve student engagement by building learning communities for any workshop modality.',
+    description: '[BW Custom]A description of the Yellowdig app.',
   },
   'appDescription-inscribe': {
     id: 'authoring.discussions.appList.appDescription-inscribe',
@@ -106,8 +107,8 @@ const messages = defineMessages({
   },
   'featureName-embedded-course-sections': {
     id: 'authoring.discussions.featureName-embedded-course-sections',
-    defaultMessage: 'Embedded course sections',
-    description: 'The name of a discussions feature.',
+    defaultMessage: 'Embedded workshop sections',
+    description: '[BW Custom]The name of a discussions feature.',
   },
   'featureName-advanced-in-context-discussion': {
     id: 'authoring.discussions.featureName-advanced-in-context-discussion',
@@ -136,8 +137,8 @@ const messages = defineMessages({
   },
   'featureName-course-cohort-support': {
     id: 'authoring.discussions.featureName-course-cohort-support',
-    defaultMessage: 'Course cohort support',
-    description: 'The name of a discussions feature.',
+    defaultMessage: 'Workshop cohort support',
+    description: '[BW Custom]The name of a discussions feature.',
   },
   'featureName-direct-messages-from-instructors': {
     id: 'authoring.discussions.featureName-direct-messages-from-instructors',

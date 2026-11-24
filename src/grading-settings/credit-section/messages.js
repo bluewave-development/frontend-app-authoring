@@ -7,7 +7,8 @@ const messages = defineMessages({
   },
   creditEligibilityDescription: {
     id: 'course-authoring.grading-settings.credit.eligibility.description',
-    defaultMessage: '% Must be greater than or equal to the course passing grade',
+    defaultMessage: '% Must be greater than or equal to the workshop passing grade',
+    description: '[BW Custom]',
   },
   creditEligibilityErrorMsg: {
     id: 'course-authoring.grading-settings.credit.eligibility.error.msg',

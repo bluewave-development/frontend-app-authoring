@@ -19,8 +19,8 @@ const messages = defineMessages({
   },
   courseContentTitle: {
     id: 'course-authoring.library-authoring.component-comparison.courseContent',
-    defaultMessage: 'Course content',
-    description: 'Title shown for course content when comparing changes',
+    defaultMessage: 'Workshop content',
+    description: '[BW Custom]Title shown for course content when comparing changes',
   },
   publishedLibraryContentTitle: {
     id: 'course-authoring.library-authoring.component-comparison.publishedLibraryContent',

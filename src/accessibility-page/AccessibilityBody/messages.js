@@ -8,22 +8,22 @@ const messages = defineMessages({
   },
   a11yBodyPageHeader: {
     id: 'a11yBodyPageHeader',
-    defaultMessage: 'Individualized Accessibility Process for Course Creators',
-    description: 'Heading for studio\'s accessibility policy page.',
+    defaultMessage: 'Individualized Accessibility Process for Workshop Creators',
+    description: '[BW Custom]Heading for studio\'s accessibility policy page.',
   },
   a11yBodyIntroGraph: {
     id: 'a11yBodyIntroGraph',
     defaultMessage: `At edX, we seek to understand and respect the unique needs and perspectives of the edX global community.
-      We value every course team and are committed to expanding access to all, including course team creators and authors with
-      disabilities. To that end, we have adopted a {communityAccessibilityLink} and this process to allow course team creators
+      We value every workshop team and are committed to expanding access to all, including workshop team creators and authors with
+      disabilities. To that end, we have adopted a {communityAccessibilityLink} and this process to allow workshop team creators
       and authors to request assistance if they are unable to develop and post content on our platform via Studio because of their
       disabilities.`,
-    description: 'Introductory paragraph outlining why we care about accessibility, and what we\'re doing about it.',
+    description: '[BW Custom]Introductory paragraph outlining why we care about accessibility, and what we\'re doing about it.',
   },
   a11yBodyStepsHeader: {
     id: 'a11yBodyStepsHeader',
-    defaultMessage: 'Course team creators and authors needing such assistance should take the following steps:',
-    description: 'Heading for list of steps authors can take for accessibility requests.',
+    defaultMessage: 'Workshop team creators and authors needing such assistance should take the following steps:',
+    description: '[BW Custom]Heading for list of steps authors can take for accessibility requests.',
   },
   a11yBodyEdxResponse: {
     id: 'a11yBodyEdxResponse',
@@ -42,8 +42,8 @@ const messages = defineMessages({
   },
   a11yBodyOngoingSupport: {
     id: 'a11yBodyOngoingSupport',
-    defaultMessage: 'EdX will provide ongoing technical support as needed and will address any additional issues that arise after the initial course creation.',
-    description: 'A statement of ongoing support.',
+    defaultMessage: 'EdX will provide ongoing technical support as needed and will address any additional issues that arise after the initial workshop creation.',
+    description: '[BW Custom]A statement of ongoing support.',
   },
   a11yBodyA11yFeedback: {
     id: 'a11yBodyA11yFeedback',
@@ -72,8 +72,8 @@ const messages = defineMessages({
   },
   a11yBodyTimeConstraints: {
     id: 'a11yBodyTimeConstraints',
-    defaultMessage: 'how soon you need access and for how long (e.g., a planned course start date or in connection with a course-related deadline such as a final essay).',
-    description: 'Time contstraint information.',
+    defaultMessage: 'how soon you need access and for how long (e.g., a planned workshop start date or in connection with a workshop-related deadline such as a final essay).',
+    description: '[BW Custom]Time contstraint information.',
   },
   a11yBodyReceipt: {
     id: 'a11yBodyReceipt',

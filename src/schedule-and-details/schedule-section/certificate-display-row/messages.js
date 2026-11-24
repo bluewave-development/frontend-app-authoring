@@ -7,7 +7,8 @@ const messages = defineMessages({
   },
   certificateBehaviorHelpText: {
     id: 'course-authoring.schedule.schedule-section.certificate-behavior.help-text',
-    defaultMessage: 'Certificates are awarded at the end of a course run',
+    defaultMessage: 'Certificates are awarded at the end of a workshop run',
+    description: '[BW Custom]',
   },
   certificateAvailableDateLabel: {
     id: 'course-authoring.schedule.schedule-section.certificate-available-date.label',
@@ -19,7 +20,8 @@ const messages = defineMessages({
   },
   certificateDisplayBehaviorToggleParagraph: {
     id: 'course-authoring.schedule.schedule-section.certificate-behavior.toggle.paragraph',
-    defaultMessage: 'In all configurations of this setting, certificates are generated for learners as soon as they achieve the passing threshold in the course (which can occur before a final assignment based on course design).',
+    defaultMessage: 'In all configurations of this setting, certificates are generated for learners as soon as they achieve the passing threshold in the workshop (which can occur before a final assignment based on workshop design).',
+    description: '[BW Custom]',
   },
   certificateDisplayBehaviorToggleHeading1: {
     id: 'course-authoring.schedule.schedule-section.certificate-behavior.toggle.heading-1',
@@ -27,19 +29,23 @@ const messages = defineMessages({
   },
   certificateDisplayBehaviorToggleParagraph1: {
     id: 'course-authoring.schedule.schedule-section.certificate-behavior.toggle.paragraph-1',
-    defaultMessage: 'Learners can access their certificate as soon as they achieve a passing grade above the course grade threshold. Note: learners can achieve a passing grade before encountering all assignments in some course configurations.',
+    defaultMessage: 'Learners can access their certificate as soon as they achieve a passing grade above the workshop grade threshold. Note: learners can achieve a passing grade before encountering all assignments in some workshop configurations.',
+    description: '[BW Custom]',
   },
   certificateDisplayBehaviorToggleHeading2: {
     id: 'course-authoring.schedule.schedule-section.certificate-behavior.toggle.heading-2',
-    defaultMessage: 'On course end date',
+    defaultMessage: 'On workshop end date',
+    description: '[BW Custom]',
   },
   certificateDisplayBehaviorToggleParagraph2: {
     id: 'course-authoring.schedule.schedule-section.certificate-behavior.toggle.paragraph-2',
-    defaultMessage: 'Learners with passing grades can access their certificate once the end date of the course has elapsed.',
+    defaultMessage: 'Learners with passing grades can access their certificate once the end date of the workshop has elapsed.',
+    description: '[BW Custom]',
   },
   certificateDisplayBehaviorToggleHeading3: {
     id: 'course-authoring.schedule.schedule-section.certificate-behavior.toggle.heading-3',
-    defaultMessage: 'A date after the course end date',
+    defaultMessage: 'A date after the workshop end date',
+    description: '[BW Custom]',
   },
   certificateDisplayBehaviorToggleParagraph3: {
     id: 'course-authoring.schedule.schedule-section.certificate-behavior.toggle.paragraph-3',
@@ -51,11 +57,13 @@ const messages = defineMessages({
   },
   certificateBehaviorDropdownOption2: {
     id: 'course-authoring.schedule.schedule-section.certificate-behavior.dropdown.option-2',
-    defaultMessage: 'End date of course',
+    defaultMessage: 'End date of workshop',
+    description: '[BW Custom]',
   },
   certificateBehaviorDropdownOption3: {
     id: 'course-authoring.schedule.schedule-section.certificate-behavior.dropdown.option-3',
-    defaultMessage: 'A date after the course end date',
+    defaultMessage: 'A date after the workshop end date',
+    description: '[BW Custom]',
   },
   certificateBehaviorDropdownEmpty: {
     id: 'course-authoring.schedule.schedule-section.certificate-behavior.dropdown.empty',

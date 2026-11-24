@@ -153,7 +153,8 @@ const messages = defineMessages({
   },
   hideContentAfterEndDescription: {
     id: 'course-authoring.course-outline.configure-modal.visibility-tab.hide-content-after-end-description',
-    defaultMessage: 'After the course\'s end date has passed, learners can no longer access its content. The subsection is not included in grade calculations.',
+    defaultMessage: 'After the workshop\'s end date has passed, learners can no longer access its content. The subsection is not included in grade calculations.',
+    description: '[BW Custom]',
   },
   hideEntireSubsection: {
     id: 'course-authoring.course-outline.configure-modal.visibility-tab.hide-entire-subsection',
@@ -161,7 +162,8 @@ const messages = defineMessages({
   },
   hideEntireSubsectionDescription: {
     id: 'course-authoring.course-outline.configure-modal.visibility-tab.hide-entire-subsection-description',
-    defaultMessage: 'Learners do not see the subsection in the course outline. The subsection is not included in grade calculations.',
+    defaultMessage: 'Learners do not see the subsection in the workshop outline. The subsection is not included in grade calculations.',
+    description: '[BW Custom]',
   },
   assessmentResultsVisibility: {
     id: 'course-authoring.course-outline.configure-modal.visibility-tab.assessment-results-visibility',

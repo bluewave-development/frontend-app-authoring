@@ -7,7 +7,8 @@ const messages = defineMessages({
   },
   headingTitle: {
     id: 'course-authoring.course-optimizer.heading.title',
-    defaultMessage: 'Course optimizer',
+    defaultMessage: 'Workshop optimizer',
+    description: '[BW Custom]',
   },
   new: {
     id: 'course-authoring.course-optimizer.new',
@@ -19,15 +20,18 @@ const messages = defineMessages({
   },
   description: {
     id: 'course-authoring.course-optimizer.description',
-    defaultMessage: 'This tool will scan your course for broken links, and any links that point to pages in your previous course run. Unpublished changes will not be included in the scan. Note that this process will take more time for larger courses.',
+    defaultMessage: 'This tool will scan your workshop for broken links, and any links that point to pages in your previous workshop run. Unpublished changes will not be included in the scan. Note that this process will take more time for larger workshops.',
+    description: '[BW Custom]',
   },
   card1Title: {
     id: 'course-authoring.course-optimizer.card1.title',
-    defaultMessage: 'Scan my course',
+    defaultMessage: 'Scan my workshop',
+    description: '[BW Custom]',
   },
   buttonTitle: {
     id: 'course-authoring.course-optimizer.button.title',
-    defaultMessage: 'Scan course',
+    defaultMessage: 'Scan workshop',
+    description: '[BW Custom]',
   },
   preparingStepTitle: {
     id: 'course-authoring.course-optimizer.peparing-step.title',
@@ -43,7 +47,8 @@ const messages = defineMessages({
   },
   scanningStepDescription: {
     id: 'course-authoring.course-optimizer.scanning-step.description',
-    defaultMessage: 'Scanning for broken links in your course (You can now leave this page safely, but avoid making drastic changes to content until the scan is complete)',
+    defaultMessage: 'Scanning for broken links in your workshop (You can now leave this page safely, but avoid making drastic changes to content until the scan is complete)',
+    description: '[BW Custom]',
   },
   successStepTitle: {
     id: 'course-authoring.course-optimizer.success-step.title',

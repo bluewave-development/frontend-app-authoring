@@ -83,11 +83,13 @@ const messages = defineMessages({
   },
   errorMessage1: {
     id: 'course-authoring.schedule.schedule-section.error-message-1',
-    defaultMessage: 'The certificates display behavior must be \'A date after the course end date\' if certificate available date is set.',
+    defaultMessage: 'The certificates display behavior must be \'A date after the workshop end date\' if certificate available date is set.',
+    description: '[BW Custom]',
   },
   errorMessage2: {
     id: 'course-authoring.schedule.schedule-section.error-message-2',
-    defaultMessage: 'The enrollment end date cannot be after the course end date.',
+    defaultMessage: 'The enrollment end date cannot be after the workshop end date.',
+    description: '[BW Custom]',
   },
   errorMessage3: {
     id: 'course-authoring.schedule.schedule-section.error-message-3',
@@ -95,19 +97,23 @@ const messages = defineMessages({
   },
   errorMessage4: {
     id: 'course-authoring.schedule.schedule-section.error-message-4',
-    defaultMessage: 'The course start date must be later than the enrollment start date.',
+    defaultMessage: 'The workshop start date must be later than the enrollment start date.',
+    description: '[BW Custom]',
   },
   errorMessage5: {
     id: 'course-authoring.schedule.schedule-section.error-message-5',
-    defaultMessage: 'The course end date must be later than the course start date.',
+    defaultMessage: 'The workshop end date must be later than the workshop start date.',
+    description: '[BW Custom]',
   },
   errorMessage6: {
     id: 'course-authoring.schedule.schedule-section.error-message-6',
-    defaultMessage: 'The certificate available date must be later than the course end date.',
+    defaultMessage: 'The certificate available date must be later than the workshop end date.',
+    description: '[BW Custom]',
   },
   errorMessage7: {
     id: 'course-authoring.schedule.schedule-section.error-message-7',
-    defaultMessage: 'The course must have an assigned start date.',
+    defaultMessage: 'The workshop must have an assigned start date.',
+    description: '[BW Custom]',
   },
   errorMessage8: {
     id: 'course-authoring.schedule.schedule-section.error-message-8',

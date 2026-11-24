@@ -3,11 +3,13 @@ import { defineMessages } from '@edx/frontend-platform/i18n';
 const messages = defineMessages({
   deleteModalTitle: {
     id: 'course-authoring.course-team.member.button.remove',
-    defaultMessage: 'Delete course team member',
+    defaultMessage: 'Delete workshop team member',
+    description: '[BW Custom]',
   },
   deleteModalMessage: {
     id: 'course-authoring.course-team.delete-modal.message',
-    defaultMessage: 'Are you sure you want to delete {email} from the course team for “{courseName}”?',
+    defaultMessage: 'Are you sure you want to delete {email} from the workshop team for “{courseName}”?',
+    description: '[BW Custom]',
   },
   deleteModalDeleteButton: {
     id: 'course-authoring.course-team.delete-modal.button.delete',
@@ -27,7 +29,8 @@ const messages = defineMessages({
   },
   warningModalTitle: {
     id: 'course-authoring.course-team.warning-modal.title',
-    defaultMessage: 'Already a course team member',
+    defaultMessage: 'Already a workshop team member',
+    description: '[BW Custom]',
   },
   warningModalMessage: {
     id: 'course-authoring.course-team.warning-modal.message',

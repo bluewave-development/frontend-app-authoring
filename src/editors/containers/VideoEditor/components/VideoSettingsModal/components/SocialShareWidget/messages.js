@@ -33,13 +33,13 @@ const messages = defineMessages({
   },
   overrideSocialSharingNote: {
     id: 'authoring.videoeditor.socialShare.overrideNote',
-    defaultMessage: 'Note: This setting is overridden by the course outline page.',
-    description: 'Message that the setting can be overriden in the course outline',
+    defaultMessage: 'Note: This setting is overridden by the workshop outline page.',
+    description: '[BW Custom]Message that the setting can be overriden in the course outline',
   },
   disclaimerSettingLocation: {
     id: 'authoring.videoeditor.socialShare.settingsDisclaimer',
-    defaultMessage: 'Change this setting on the course outline page.',
-    description: 'Message for disabled checkbox that notifies user that setting can be modified in course outline',
+    defaultMessage: 'Change this setting on the workshop outline page.',
+    description: '[BW Custom]Message for disabled checkbox that notifies user that setting can be modified in course outline',
   },
 });
 

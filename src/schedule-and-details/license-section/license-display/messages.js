@@ -7,7 +7,8 @@ const messages = defineMessages({
   },
   licenseDisplayParagraph: {
     id: 'course-authoring.schedule-section.license.license-display.paragraph',
-    defaultMessage: 'The following message will be displayed at the bottom of the courseware pages within your course:',
+    defaultMessage: 'The following message will be displayed at the bottom of the courseware pages within your workshop:',
+    description: '[BW Custom]',
   },
 });
 
