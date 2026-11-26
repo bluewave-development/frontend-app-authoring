@@ -5,7 +5,6 @@ import { useIntl } from '@edx/frontend-platform/i18n';
 import { type Container, useToggle } from '@openedx/paragon';
 
 import { useWaffleFlags } from '../data/apiHooks';
-import { useHelpUrls } from '../help-urls/hooks';
 import { SearchModal } from '../search-modal';
 import {
   useContentMenuItems, useLibraryToolsMenuItems, useSettingMenuItems, useToolsMenuItems,
@@ -42,9 +41,8 @@ const Header = ({
 
   const studioBaseUrl = getConfig().STUDIO_BASE_URL;
   const meiliSearchEnabled = [true, 'true'].includes(getConfig().MEILISEARCH_ENABLED);
-  const { home: studioHelpHomeUrl } = useHelpUrls(['home']) as { home?: string };
   const helpLabel = intl.formatMessage(messages['header.help.label']);
-  const helpUrl = studioHelpHomeUrl || DEFAULT_STUDIO_HELP_URL;
+  const helpUrl = DEFAULT_STUDIO_HELP_URL;
 
   useEffect(() => {
     const injectHelpLink = () => {
@@ -81,8 +79,12 @@ const Header = ({
         helpLink.style.textDecoration = 'none';
       }
 
-      helpLink.href = helpUrl;
-      helpLink.textContent = helpLabel;
+      if (helpLink.getAttribute('href') !== helpUrl) {
+        helpLink.setAttribute('href', helpUrl);
+      }
+      if (helpLink.textContent !== helpLabel) {
+        helpLink.textContent = helpLabel;
+      }
 
       if (helpLink.parentNode !== userContainer.parentNode || helpLink.nextSibling !== userContainer) {
         userContainer.parentNode.insertBefore(helpLink, userContainer);
@@ -90,15 +92,14 @@ const Header = ({
     };
 
     injectHelpLink();
-    const timer = window.setTimeout(injectHelpLink, 150);
-    const observer = new MutationObserver(() => {
-      injectHelpLink();
-    });
-    observer.observe(document.body, { childList: true, subtree: true });
+    const t1 = window.setTimeout(injectHelpLink, 150);
+    const t2 = window.setTimeout(injectHelpLink, 500);
+    const t3 = window.setTimeout(injectHelpLink, 1200);
 
     return () => {
-      window.clearTimeout(timer);
-      observer.disconnect();
+      window.clearTimeout(t1);
+      window.clearTimeout(t2);
+      window.clearTimeout(t3);
     };
   }, [helpLabel, helpUrl]);
 
