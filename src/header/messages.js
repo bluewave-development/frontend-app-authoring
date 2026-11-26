@@ -166,6 +166,11 @@ const messages = defineMessages({
     defaultMessage: 'Back to workshop outline in Studio',
     description: '[BW Custom]The aria label for the link back to the Studio Course Outline',
   },
+  'header.help.label': {
+    id: 'header.help.label',
+    defaultMessage: 'Help',
+    description: '[BW Custom]Label for Help link in Studio header',
+  },
 });
 
 export default messages;
