@@ -32,7 +32,8 @@ export function fetchCourseApps(courseId) {
     dispatch(updateLoadingStatus({ courseId, status: RequestStatus.IN_PROGRESS }));
 
     try {
-      const courseApps = await getCourseApps(courseId);
+      const rawCourseApps = await getCourseApps(courseId);
+      const courseApps = rawCourseApps.filter(app => app.id !== 'discussion');
 
       courseApps.sort((firstEl, secondEl) => (
         COURSE_APPS_ORDER.indexOf(firstEl.id) - COURSE_APPS_ORDER.indexOf(secondEl.id)));
