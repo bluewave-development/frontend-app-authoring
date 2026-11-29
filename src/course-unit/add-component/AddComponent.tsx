@@ -202,7 +202,7 @@ const AddComponent = ({
                 const { type, displayName, beta } = component;
                 let modalParams: { open: () => void, close: () => void, isOpen: boolean };
 
-                if (!component.templates.length) {
+                if (!component.templates.length || type === COMPONENT_TYPES.discussion) {
                   return null;
                 }
 
